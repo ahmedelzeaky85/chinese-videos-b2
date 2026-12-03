@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "zh-b2-day13-s01",
+   "zh": "全球变暖是人类面临的最大挑战之一。",
+   "pinyin": "Quánqiú biànnuǎn shì rénlèi miànlín de zuì dà tiǎozhàn zhīyī.",
+   "ar": "الاحتباس الحراري من أكبر التحديات اللي بتواجه البشرية",
+   "bytes": 33024
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "zh-b2-day13-s02",
+   "zh": "海平面上升威胁着沿海城市的安全。",
+   "pinyin": "Hǎipíngmiàn shàngshēng wēixié zhe yánhǎi chéngshì de ānquán.",
+   "ar": "ارتفاع مستوى البحر بيهدد أمان المدن الساحلية",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "zh-b2-day13-s03",
+   "zh": "许多国家承诺减少碳排放。",
+   "pinyin": "Xǔduō guójiā chéngnuò jiǎnshǎo tàn páifàng.",
+   "ar": "دول كتير وعدت إنها تقلل انبعاثات الكربون",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "zh-b2-day13-s04",
+   "zh": "可再生能源正在逐步取代化石燃料。",
+   "pinyin": "Kě zài shēngnéngyuán zhèngzài zhúbù qǔdài huàshí ránliào.",
+   "ar": "الطاقة المتجددة بتاخد مكان الوقود الأحفوري بالتدريج",
+   "bytes": 32448
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "zh-b2-day13-s05",
+   "zh": "极端天气事件变得越来越频繁。",
+   "pinyin": "Jíduān tiānqì shìjiàn biànde yuèláiyuè pínfán.",
+   "ar": "الظواهر الجوية المتطرفة بقت بتحصل أكتر من الأول",
+   "bytes": 28032
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "zh-b2-day13-s06",
+   "zh": "保护森林就是保护我们自己的未来。",
+   "pinyin": "Bǎohù sēnlín jiùshì bǎohù wǒmen zìjǐ de wèilái.",
+   "ar": "حماية الغابات يعني حماية مستقبلنا إحنا",
+   "bytes": 26688
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "zh-b2-day13-s07",
+   "zh": "这个城市空气质量差的主要原因是汽车尾气。",
+   "pinyin": "Zhège chéngshì kōngqì zhìliàng chà de zhǔyào yuányīn shì qìchē wěiqì.",
+   "ar": "السبب الأساسي لوحشية الهوا في المدينة دي هو عادم العربيات",
+   "bytes": 31872
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "zh-b2-day13-s08",
+   "zh": "垃圾分类可以有效地减少环境污染。",
+   "pinyin": "Lājī fēnlèi kěyǐ yǒu xiào dì jiǎnshǎo huánjìng wūrǎn.",
+   "ar": "فصل الزبالة بيقدر يقلل تلوث البيئة بشكل فعال",
+   "bytes": 34944
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "zh-b2-day13-s09",
+   "zh": "政府鼓励市民使用公共交通工具出行。",
+   "pinyin": "Zhèngfǔ gǔlì shìmín shǐyòng gōnggòng jiāotōng gōngjù chūxíng.",
+   "ar": "الحكومة بتشجع الناس تستخدم المواصلات العامة",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "zh-b2-day13-s10",
+   "zh": "塑料污染已经成为海洋生态的严重威胁。",
+   "pinyin": "Sùliào wūrǎn yǐjīng chéngwéi hǎiyáng shēngtài de yánzhòng wēixié.",
+   "ar": "تلوث البلاستيك بقى تهديد حقيقي للبيئة البحرية",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "zh-b2-day13-s11",
+   "zh": "每个人都应该为保护环境尽一份力。",
+   "pinyin": "Měi ge rén dōu yīnggāi wèi bǎohù huánjìng jǐn yí fèn lì.",
+   "ar": "كل واحد لازم يساعد في حماية البيئة ولو بحاجة بسيطة",
+   "bytes": 31872
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "zh-b2-day13-s12",
+   "zh": "气候变化影响了农业生产的稳定。",
+   "pinyin": "Qìhòu biànhuà yǐngxiǎng le nóngyè shēngchǎn de wěndìng.",
+   "ar": "تغير المناخ بيأثر على استقرار الإنتاج الزراعي",
+   "bytes": 29184
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "zh-b2-day13-s13",
+   "zh": "植树造林是改善生态环境的重要措施。",
+   "pinyin": "Zhíshù zàolín shì gǎishàn shēngtài huánjìng de zhòngyào cuòshī.",
+   "ar": "زراعة الغابات إجراء مهم لتحسين البيئة",
+   "bytes": 30144
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "zh-b2-day13-s14",
+   "zh": "这个地区连续三年遭遇了严重的干旱。",
+   "pinyin": "Zhège dìqū liánxù sānnián zāoyù le yánzhòng de gānhàn.",
+   "ar": "المنطقة دي شافت جفاف شديد تلات سنين ورا بعض",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "zh-b2-day13-s15",
+   "zh": "节约用水用电应该成为每个人的习惯。",
+   "pinyin": "Jiéyuē yòngshuǐ yòngdiàn yīnggāi chéngwéi měi ge rén de xíguàn.",
+   "ar": "توفير الماية والكهربا لازم يبقى عادة عند كل واحد",
+   "bytes": 31872
+  }
+ ]
+}

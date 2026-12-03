@@ -1,0 +1,188 @@
+{
+ "level": "b2",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "zh-b2-day12-s01",
+   "zh": "莎拉，你看到那条被转发了几万次的新闻了吗？",
+   "pinyin": "Shālā, nǐ kàndào nàtiáo bèi zhuǎnfā le jǐwàn cì de xīnwén le ma?",
+   "ar": "سارة، شفتي الخبر اللي اتعمله مشاركة عشرات التلاف مرة؟",
+   "bytes": 33024
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "zh-b2-day12-s02",
+   "zh": "看到了，不过我觉得它的真实性有待核实。",
+   "pinyin": "Kàndào le, bùguò wǒ juéde tā de zhēnshíxìng yǒu dài héshí.",
+   "ar": "شفتها، بس أنا شايفة إن صحتها محتاجة تتأكد",
+   "bytes": 39552
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "zh-b2-day12-s03",
+   "zh": "你说得对，网络上的信息不一定都是真的。",
+   "pinyin": "Nǐ shuō de duì, wǎngluò shàng de xìnxī bù yídìng dōu shì zhēn de.",
+   "ar": "كلامك صح، مش كل حاجة على النت لازم تكون حقيقية",
+   "bytes": 34752
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "zh-b2-day12-s04",
+   "zh": "很多人不核实就转发，这样很容易传播谣言。",
+   "pinyin": "Hěn duō rén bù héshí jiù zhuǎnfā, zhèyàng hěn róngyì chuánbō yáoyán.",
+   "ar": "ناس كتير بتشارك من غير ما تتأكد، وكده بتنشر الشائعات",
+   "bytes": 32448
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "zh-b2-day12-s05",
+   "zh": "随着社交媒体的发展，假新闻越来越多了。",
+   "pinyin": "Suízhe shèjiāo méitǐ de fāzhǎn, jiǎxīnwén yuèláiyuè duō le.",
+   "ar": "مع تطور السوشيال ميديا، الأخبار الكدب بقت أكتر",
+   "bytes": 33024
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "zh-b2-day12-s06",
+   "zh": "政府应该加强对网络平台的监管。",
+   "pinyin": "Zhèngfǔ yīnggāi jiāqiáng duì wǎngluò píngtái de jiānguǎn.",
+   "ar": "الحكومة لازم تقوّي الرقابة على منصات النت",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "zh-b2-day12-s07",
+   "zh": "你平时花多少时间在手机上？",
+   "pinyin": "Nǐ píngshí huā duōshǎo shíjiān zài shǒujī shàng?",
+   "ar": "إنتي بتقضي قد إيه وقت على الموبايل؟",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "zh-b2-day12-s08",
+   "zh": "说实话，差不多三个小时，我知道这太长了。",
+   "pinyin": "Shuō shíhuà, chàbuduō sān ge xiǎoshí, wǒ zhīdào zhètàizhǎng le.",
+   "ar": "بصراحة حوالي تلات ساعات، أنا عارفة إن ده كتير",
+   "bytes": 34368
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "zh-b2-day12-s09",
+   "zh": "过度使用手机会影响睡眠和工作效率。",
+   "pinyin": "Guòdù shǐyòng shǒujī huì yǐngxiǎng shuìmián hé gōngzuò xiàolǜ.",
+   "ar": "الاستخدام الزيادة للموبايل بيأثر على النوم وكفاءة الشغل",
+   "bytes": 34752
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "zh-b2-day12-s10",
+   "zh": "所以我最近开始限制自己上网的时间。",
+   "pinyin": "Suǒyǐ wǒ zuìjìn kāishǐ xiànzhì zìjǐ shàngwǎng de shíjiān.",
+   "ar": "علشان كده أنا بدأت أقلل وقت النت بتاعي",
+   "bytes": 28032
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "zh-b2-day12-s11",
+   "zh": "好办法。你觉得人工智能会取代记者吗？",
+   "pinyin": "Hǎo bànfǎ. Nǐ juéde réngōng zhìnéng huì qǔdài jìzhě ma?",
+   "ar": "فكرة كويسة. بتفتكري الذكاء الاصطناعي ممكن ياخد مكان الصحفيين؟",
+   "bytes": 34752
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "zh-b2-day12-s12",
+   "zh": "简单的新闻可能会，但是深度报道还需要人来做。",
+   "pinyin": "Jiǎndān de xīnwén kěnéng huì, dànshì shēndù bàodào hái xūyào rénlái zuò.",
+   "ar": "الأخبار البسيطة ممكن، بس التقارير العميقة لسه محتاجة بني آدمين",
+   "bytes": 32064
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "zh-b2-day12-s13",
+   "zh": "科学研究证明了运动对大脑有好处。",
+   "pinyin": "Kēxué yánjiū zhèngmíng le yùndòng duì dànǎo yǒu hǎochù.",
+   "ar": "الأبحاث العلمية أثبتت إن الرياضة مفيدة للمخ",
+   "bytes": 31104
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "zh-b2-day12-s14",
+   "zh": "所以我每天早上去公园跑步。",
+   "pinyin": "Suǒyǐ wǒ měitiān zǎoshàng qù gōngyuán pǎobù.",
+   "ar": "علشان كده أنا باجري في الجنينة كل صبح",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "zh-b2-day12-s15",
+   "zh": "医疗技术发展得真快，很多病都能治好了。",
+   "pinyin": "Yīliáo jìshù fāzhǎn de zhēnkuài, hěn duō bìng dōu néngzhì hǎo le.",
+   "ar": "التقنيات الطبية بتتطور بسرعة، وأمراض كتير بقت بتتعالج",
+   "bytes": 31488
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "zh-b2-day12-s16",
+   "zh": "是啊，不过预防比治疗更重要。",
+   "pinyin": "Shì a, bùguò yùfáng bǐ zhìliáo gèng zhòngyào.",
+   "ar": "أيوه، بس الوقاية أهم من العلاج",
+   "bytes": 27264
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "zh-b2-day12-s17",
+   "zh": "你参加过那个在线教育平台的课程吗？",
+   "pinyin": "Nǐ cānjiā guò nàge zài xiànjiàoyù píngtái de kèchéng ma?",
+   "ar": "إنتي خدتي كورسات على منصة التعليم الأونلاين دي؟",
+   "bytes": 29952
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "zh-b2-day12-s18",
+   "zh": "参加过，课程的质量比我想象的要好。",
+   "pinyin": "Cānjiā guò, kèchéng de zhìliàng bǐ wǒ xiǎngxiàng de yào hǎo.",
+   "ar": "خدتها، وجودة الكورسات أحسن مما كنت متخيلة",
+   "bytes": 27264
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "zh-b2-day12-s19",
+   "zh": "经验比学历更重要吗？",
+   "pinyin": "Jīngyàn bǐ xuélì gèng zhòngyào ma?",
+   "ar": "الخبرة أهم من الشهادة؟",
+   "bytes": 21312
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "zh-b2-day12-s20",
+   "zh": "我觉得两者都重要，关键看工作的性质。",
+   "pinyin": "Wǒ juéde liǎngzhě dōu zhòngyào, guānjiàn kàn gōngzuò de xìngzhì.",
+   "ar": "أنا شايفة الاتنين مهمين، والمهم نوع الشغل",
+   "bytes": 29568
+  }
+ ]
+}

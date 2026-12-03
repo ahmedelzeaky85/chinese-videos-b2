@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 15,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "zh-b2-day15-s01",
+   "zh": "这所大学的工程专业在全国排名前列。",
+   "pinyin": "Zhèsuǒ dàxué de gōngchéng zhuānyè zài quánguó páimíng qiánliè.",
+   "ar": "تخصص الهندسة في الجامعة دي من الأوائل على مستوى البلد",
+   "bytes": 31104
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "zh-b2-day15-s02",
+   "zh": "越来越多的学生选择出国留学。",
+   "pinyin": "Yuèláiyuè duō de xuéshēng xuǎnzé chūguó liúxué.",
+   "ar": "طلبة أكتر وأكتر بيختاروا يدرسوا بره",
+   "bytes": 26688
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "zh-b2-day15-s03",
+   "zh": "奖学金帮助许多贫困学生完成了学业。",
+   "pinyin": "Jiǎngxuéjīn bāngzhù xǔduō pínkùn xuéshēng wánchéng le xuéyè.",
+   "ar": "المنح الدراسية ساعدت طلبة فقراء كتير يخلصوا دراستهم",
+   "bytes": 31488
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "zh-b2-day15-s04",
+   "zh": "大学不仅传授知识，还培养学生的能力。",
+   "pinyin": "Dàxué bù jǐn chuánshòu zhīshí, hái péiyǎng xuéshēng de nénglì.",
+   "ar": "الجامعة مش بس بتدي معلومات، لأ كمان بتنمي قدرات الطلبة",
+   "bytes": 31872
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "zh-b2-day15-s05",
+   "zh": "他一边打工一边读大学。",
+   "pinyin": "Tā yì biān dǎgōng yì biān dú dàxué.",
+   "ar": "هو بيشتغل وبيدرس في الجامعة في نفس الوقت",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "zh-b2-day15-s06",
+   "zh": "毕业论文必须在五月底之前提交。",
+   "pinyin": "Bìyè lùnwén bìxū zài wǔyuè dǐ zhīqián tíjiāo.",
+   "ar": "الرسالة النهائية لازم تتسلم قبل آخر شهر مايو",
+   "bytes": 29184
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "zh-b2-day15-s07",
+   "zh": "这所学校的录取标准非常严格。",
+   "pinyin": "Zhèsuǒ xuéxiào de lùqǔ biāozhǔn fēicháng yángé.",
+   "ar": "شروط القبول في المدرسة دي صعبة جداً",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "zh-b2-day15-s08",
+   "zh": "在线课程让学习变得更加灵活。",
+   "pinyin": "Zài xiàn kèchéng ràng xuéxí biànde gèng jiā línghuó.",
+   "ar": "الكورسات الأونلاين خلت التعلم أكتر مرونة",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "zh-b2-day15-s09",
+   "zh": "教育公平是社会进步的重要标志。",
+   "pinyin": "Jiàoyù gōngpíng shì shèhuì jìnbù de zhòngyào biāozhì.",
+   "ar": "عدالة التعليم علامة مهمة لتقدم المجتمع",
+   "bytes": 26112
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "zh-b2-day15-s10",
+   "zh": "她的研究方向是人工智能在教育中的应用。",
+   "pinyin": "Tā de yánjiū fāngxiàng shì réngōng zhìnéng zài jiàoyù zhōng de yìngyòng.",
+   "ar": "اتجاه بحثها هو استخدام الذكاء الاصطناعي في التعليم",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day15-line011.mp3",
+   "sentence_id": "zh-b2-day15-s11",
+   "zh": "很多公司看重应聘者的实际能力而不是学历。",
+   "pinyin": "Hěn duō gōngsī kànzhòng yìngpìnzhě de shíjì nénglì ér bú shì xuélì.",
+   "ar": "شركات كتير بتهتم بقدرة المتقدم الفعلية مش بالشهادة",
+   "bytes": 32064
+  },
+  {
+   "line": 12,
+   "file": "day15-line012.mp3",
+   "sentence_id": "zh-b2-day15-s12",
+   "zh": "学费上涨让许多家庭感到压力。",
+   "pinyin": "Xuéfèi shàngzhǎng ràng xǔduō jiātíng gǎndào yālì.",
+   "ar": "زيادة المصاريف الدراسية عملت ضغط على أسر كتير",
+   "bytes": 28032
+  },
+  {
+   "line": 13,
+   "file": "day15-line013.mp3",
+   "sentence_id": "zh-b2-day15-s13",
+   "zh": "他获得了博士学位后留校任教。",
+   "pinyin": "Tā huòdé le bóshì xuéwèi hòu liúxiào rènjiào.",
+   "ar": "بعد ما خد الدكتوراه فضل يدرّس في الجامعة",
+   "bytes": 26112
+  },
+  {
+   "line": 14,
+   "file": "day15-line014.mp3",
+   "sentence_id": "zh-b2-day15-s14",
+   "zh": "图书馆每天开放到晚上十点。",
+   "pinyin": "Túshūguǎn měitiān kāifàng dào wǎnshàng shídiǎn.",
+   "ar": "المكتبة بتفتح كل يوم لحد الساعة عشرة بالليل",
+   "bytes": 26688
+  },
+  {
+   "line": 15,
+   "file": "day15-line015.mp3",
+   "sentence_id": "zh-b2-day15-s15",
+   "zh": "课外活动对学生的全面发展很重要。",
+   "pinyin": "Kèwài huódòng duì xuéshēng de quánmiàn fāzhǎn hěn zhòngyào.",
+   "ar": "الأنشطة اللاصفية مهمة للتطور الشامل للطلبة",
+   "bytes": 26304
+  }
+ ]
+}

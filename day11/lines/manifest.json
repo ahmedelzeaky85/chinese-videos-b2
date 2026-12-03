@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "zh-b2-day11-s01",
+   "zh": "每个公民都享有受教育的权利。",
+   "pinyin": "Měi ge gōngmín dōu xiǎngyǒu shòu jiàoyù de quánlì.",
+   "ar": "كل مواطن ليه حق التعليم",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "zh-b2-day11-s02",
+   "zh": "这部法律保护消费者的合法权益。",
+   "pinyin": "Zhèbù fǎlǜ bǎohù xiāofèizhě de héfǎ quányì.",
+   "ar": "القانون ده بيحمي حقوق المستهلكين المشروعة",
+   "bytes": 28032
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "zh-b2-day11-s03",
+   "zh": "他因为违反交通规则而被罚款。",
+   "pinyin": "Tā yīnwèi wéifǎn jiāotōng guīzé ér bèi fákuǎn.",
+   "ar": "اتغرم عشان خالف قواعد المرور",
+   "bytes": 26304
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "zh-b2-day11-s04",
+   "zh": "法院将于下周审理这个案件。",
+   "pinyin": "Fǎyuàn jiāng yú xiàzhōu shěnlǐ zhège ànjiàn.",
+   "ar": "المحكمة هتنظر في القضية دي الأسبوع الجاي",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "zh-b2-day11-s05",
+   "zh": "法律面前人人平等。",
+   "pinyin": "Fǎlǜ miànqián rénrén píngděng.",
+   "ar": "الكل سواسية قدام القانون",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "zh-b2-day11-s06",
+   "zh": "如果你遇到纠纷，可以寻求法律帮助。",
+   "pinyin": "Rúguǒ nǐ yùdào jiūfēn, kěyǐ xúnqiú fǎlǜ bāngzhù.",
+   "ar": "لو عندك مشكلة قانونية، تقدر تطلب مساعدة قانونية",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "zh-b2-day11-s07",
+   "zh": "这位律师专门处理劳动纠纷案件。",
+   "pinyin": "Zhèwèi lǜshī zhuānmén chǔlǐ láodòng jiūfēn ànjiàn.",
+   "ar": "المحامي ده متخصص في قضايا الخلافات العمالية",
+   "bytes": 27264
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "zh-b2-day11-s08",
+   "zh": "新法规将于明年一月一日开始实施。",
+   "pinyin": "Xīn fǎguī jiāng yú míngnián yí yuè yí rì kāishǐ shíshī.",
+   "ar": "اللائحة الجديدة هتتطبق من أول يناير السنة الجاية",
+   "bytes": 31488
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "zh-b2-day11-s09",
+   "zh": "他被指控犯有欺诈罪。",
+   "pinyin": "Tā bèi zhǐkòng fànyǒu qīzhà zuì.",
+   "ar": "هو متهم بجريمة نصب",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "zh-b2-day11-s10",
+   "zh": "知法守法是每个公民的义务。",
+   "pinyin": "Zhīfǎ shǒufǎ shì měi ge gōngmín de yìwù.",
+   "ar": "معرفة القانون واحترامه واجب كل مواطن",
+   "bytes": 27264
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "zh-b2-day11-s11",
+   "zh": "这项修正案获得了议会的批准。",
+   "pinyin": "Zhèxiàng xiūzhèngàn huòdé le yìhuì de pīzhǔn.",
+   "ar": "التعديل ده اتوافق عليه من البرلمان",
+   "bytes": 25152
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "zh-b2-day11-s12",
+   "zh": "受害人有权要求赔偿损失。",
+   "pinyin": "Shòuhàirén yǒu quán yāoqiú péicháng sǔnshī.",
+   "ar": "المتضرر ليه حق يطلب تعويض عن الخساير",
+   "bytes": 27072
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "zh-b2-day11-s13",
+   "zh": "警察正在调查这起盗窃案。",
+   "pinyin": "Jǐngchá zhèngzài diàochá zhèqǐ dàoqièàn.",
+   "ar": "البوليس بيحقق في قضية السرقة دي",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "zh-b2-day11-s14",
+   "zh": "未成年人需要特殊的法律保护。",
+   "pinyin": "Wèichéng niánrén xūyào tèshū de fǎlǜ bǎohù.",
+   "ar": "القاصرين محتاجين حماية قانونية خاصة",
+   "bytes": 26688
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "zh-b2-day11-s15",
+   "zh": "签署合同前一定要仔细阅读条款。",
+   "pinyin": "Qiānshǔ hétóng qián yídìng yào zǐxì yuèdú tiáokuǎn.",
+   "ar": "لازم تقرا البنود كويس قبل ما توقع العقد",
+   "bytes": 30144
+  }
+ ]
+}
