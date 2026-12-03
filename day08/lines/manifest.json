@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "zh-b2-day08-s01",
+   "zh": "随着社会发展，很多传统职业正在消失。",
+   "pinyin": "Suízhe shèhuì fāzhǎn, hěn duō chuántǒng zhíyè zhèngzài xiāoshī.",
+   "ar": "مع تطور المجتمع، مهن تقليدية كتير بتختفي",
+   "bytes": 33024
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "zh-b2-day08-s02",
+   "zh": "远程办公越来越受到年轻人的欢迎。",
+   "pinyin": "Yuǎnchéng bàngōng yuèláiyuè shòudào niánqīngrén de huānyíng.",
+   "ar": "الشغل من البيت بيبقى أكتر انتشار بين الشباب",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "zh-b2-day08-s03",
+   "zh": "加班文化对员工的身心健康有害。",
+   "pinyin": "Jiābān wénhuà duì yuángōng de shēnxīn jiànkāng yǒu hài.",
+   "ar": "ثقافة السهر في الشغل بتضر بصحة الموظفين النفسية والجسدية",
+   "bytes": 27072
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "zh-b2-day08-s04",
+   "zh": "人工智能可能会取代一些简单的工作。",
+   "pinyin": "Réngōng zhìnéng kěnéng huì qǔdài yìxiē jiǎndān de gōngzuò.",
+   "ar": "الذكاء الاصطناعي ممكن ياخد مكان الشغلانات البسيطة",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "zh-b2-day08-s05",
+   "zh": "政府应该为失业者提供更多的帮助。",
+   "pinyin": "Zhèngfǔ yīnggāi wèi shīyèzhě tígōng gèng duō de bāngzhù.",
+   "ar": "الحكومة لازم تساعد العاطلين أكتر",
+   "bytes": 24768
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "zh-b2-day08-s06",
+   "zh": "平衡工作和生活是许多人的愿望。",
+   "pinyin": "Pínghéng gōngzuò hé shēnghuó shì xǔduō rén de yuànwàng.",
+   "ar": "التوازن بين الشغل والحياة أمنية ناس كتير",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "zh-b2-day08-s07",
+   "zh": "他在一家跨国公司担任高级管理人员。",
+   "pinyin": "Tā zài yì jiā kuàguó gōngsī dānrèn gāojí guǎnlǐ rényuán.",
+   "ar": "هو شغال مدير تنفيذي كبير في شركة عالمية",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "zh-b2-day08-s08",
+   "zh": "越来越多的人选择自由职业。",
+   "pinyin": "Yuèláiyuè duō de rén xuǎnzé zìyóu zhíyè.",
+   "ar": "ناس أكتر وأكتر بتختار الشغل الحر",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "zh-b2-day08-s09",
+   "zh": "工作经验比学历更重要吗？",
+   "pinyin": "Gōngzuò jīngyàn bǐ xuélì gèng zhòngyào ma?",
+   "ar": "الخبرة العملية أهم من الشهادة؟",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "zh-b2-day08-s10",
+   "zh": "这家公司为员工提供了很好的福利。",
+   "pinyin": "Zhèjiā gōngsī wèi yuángōng tígōng le hěn hǎo de fúlì.",
+   "ar": "الشركة دي بتقدم للموظفين مميزات كويسة جداً",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "zh-b2-day08-s11",
+   "zh": "找工作时，第一印象非常重要。",
+   "pinyin": "Zhǎo gōngzuò shí, dì yīyìnxiàng fēicháng zhòngyào.",
+   "ar": "وأنت بتدوّر على شغل، الانطباع الأول مهم جداً",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "zh-b2-day08-s12",
+   "zh": "她决定辞职去追求自己的梦想。",
+   "pinyin": "Tā juédìng cízhí qù zhuīqiú zìjǐ de mèngxiǎng.",
+   "ar": "هي قررت تستقيل علشان تحقق حلمها",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "zh-b2-day08-s13",
+   "zh": "现代社会竞争越来越激烈。",
+   "pinyin": "Xiàndài shèhuì jìngzhēng yuèláiyuè jīliè.",
+   "ar": "المنافسة في المجتمع الحديث بتزيد",
+   "bytes": 24768
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "zh-b2-day08-s14",
+   "zh": "很多大学生毕业后找不到合适的工作。",
+   "pinyin": "Hěn duō dàxuéshēng bìyè hòu zhǎo bú dào héshì de gōngzuò.",
+   "ar": "خريجين جامعات كتير مش بيلاقوا شغل مناسب بعد التخرج",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "zh-b2-day08-s15",
+   "zh": "职业培训能帮助工人掌握新技能。",
+   "pinyin": "Zhíyè péixùn néng bāngzhù gōngrén zhǎngwò xīnjìnéng.",
+   "ar": "التدريب المهني بيساعد العمال يتعلموا مهارات جديدة",
+   "bytes": 29184
+  }
+ ]
+}

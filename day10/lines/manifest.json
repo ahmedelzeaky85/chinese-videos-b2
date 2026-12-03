@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 10,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "zh-b2-day10-s01",
+   "zh": "近年来，这个国家的经济发展很快。",
+   "pinyin": "Jìnniánlái, zhège guójiā de jīngjì fāzhǎn hěn kuài.",
+   "ar": "في السنين الأخيرة، اقتصاد البلد دي بيكبر بسرعة",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "zh-b2-day10-s02",
+   "zh": "物价上涨给普通家庭带来了很大压力。",
+   "pinyin": "Wùjià shàngzhǎng gěi pǔtōng jiātíng dàilái le hěn dà yālì.",
+   "ar": "غلاء الأسعار عمل ضغط كبير على الأسر العادية",
+   "bytes": 31104
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "zh-b2-day10-s03",
+   "zh": "政府采取了一系列措施刺激经济增长。",
+   "pinyin": "Zhèngfǔ cǎiqǔ le yí xìliè cuòshī cìjī jīngjì zēngzhǎng.",
+   "ar": "الحكومة خدت إجراءات كتير علشان تحفز النمو الاقتصادي",
+   "bytes": 30144
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "zh-b2-day10-s04",
+   "zh": "通货膨胀率已经连续三个月上升。",
+   "pinyin": "Tōnghuòpéngzhànglǜ yǐjīng liánxù sān ge yuè shàngshēng.",
+   "ar": "معدل التضخم بيطلع من تلات شهور ورا بعض",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "zh-b2-day10-s05",
+   "zh": "这家公司去年的利润下降了百分之十五。",
+   "pinyin": "Zhèjiā gōngsī qùnián de lìrùn xiàjiàng le bǎifēnzhīshíwǔ.",
+   "ar": "أرباح الشركة دي السنة اللي فاتت نزلت خمستاشر في المية",
+   "bytes": 29568
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "zh-b2-day10-s06",
+   "zh": "旅游业是当地的支柱产业之一。",
+   "pinyin": "Lǚyóuyè shì dāngdì de zhīzhù chǎnyè zhīyī.",
+   "ar": "السياحة من الصناعات الأساسية في المنطقة دي",
+   "bytes": 24384
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "zh-b2-day10-s07",
+   "zh": "越来越多的人开始在网上投资理财。",
+   "pinyin": "Yuèláiyuè duō de rén kāishǐ zài wǎngshàng tóuzī lǐcái.",
+   "ar": "ناس كتير بدأوا يستثمروا فلوسهم على النت",
+   "bytes": 33984
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "zh-b2-day10-s08",
+   "zh": "经济危机导致许多小企业倒闭。",
+   "pinyin": "Jīngjì wēijī dǎozhì xǔduō xiǎo qǐyè dǎobì.",
+   "ar": "الأزمة الاقتصادية خلى شركات صغيرة كتير تقفل",
+   "bytes": 28032
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "zh-b2-day10-s09",
+   "zh": "出口贸易对这个国家的经济非常重要。",
+   "pinyin": "Chūkǒu màoyì duì zhège guójiā de jīngjì fēicháng zhòngyào.",
+   "ar": "تجارة التصدير مهمة جداً لاقتصاد البلد دي",
+   "bytes": 30528
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "zh-b2-day10-s10",
+   "zh": "房价太高，年轻人买不起房子。",
+   "pinyin": "Fángjià tài gāo, niánqīngrén mǎi bùqǐ fángzi.",
+   "ar": "أسعار العقارات غالية، الشباب مش قادرين يشتروا",
+   "bytes": 27264
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "zh-b2-day10-s11",
+   "zh": "银行降低了贷款利率以鼓励消费。",
+   "pinyin": "Yínháng jiàngdī le dàikuǎn lìlǜ yǐ gǔlì xiāofèi.",
+   "ar": "البنك نزّل فايدة القروض علشان يشجع الاستهلاك",
+   "bytes": 29184
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "zh-b2-day10-s12",
+   "zh": "这个地区的失业率有所上升。",
+   "pinyin": "Zhège dìqū de shīyèlǜ yǒu suǒ shàngshēng.",
+   "ar": "معدل البطالة في المنطقة دي زاد شوية",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "zh-b2-day10-s13",
+   "zh": "股市最近波动很大，投资者都很谨慎。",
+   "pinyin": "Gǔshì zuìjìn bōdòng hěn dà, tóuzīzhě dōu hěn jǐnshèn.",
+   "ar": "البورصة بتتقلب كتير الفترة دي، والمستثمرين حذرين",
+   "bytes": 31488
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "zh-b2-day10-s14",
+   "zh": "政府提高了最低工资标准。",
+   "pinyin": "Zhèngfǔ tígāo le zuì dīgōngzī biāozhǔn.",
+   "ar": "الحكومة رفعت الحد الأدنى للمرتبات",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "zh-b2-day10-s15",
+   "zh": "发展绿色经济是未来的趋势。",
+   "pinyin": "Fāzhǎn lǜsè jīngjì shì wèilái de qūshì.",
+   "ar": "تطوير الاقتصاد الأخضر ده اتجاه المستقبل",
+   "bytes": 26688
+  }
+ ]
+}

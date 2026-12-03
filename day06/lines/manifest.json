@@ -1,0 +1,188 @@
+{
+ "level": "b2",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "zh-b2-day06-s01",
+   "zh": "欧麦尔，听说你们公司明年的预算被削减了？",
+   "pinyin": "Ōumàiěr, tīngshuō nǐmen gōngsī míngnián de yùsuàn bèi xuējiǎn le?",
+   "ar": "عمر، سمعت إن ميزانية شركتكم للسنة الجاية اتقللت؟",
+   "bytes": 31488
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "zh-b2-day06-s02",
+   "zh": "是的，这个项目也被推迟到下半年了。",
+   "pinyin": "Shì de, zhège xiàngmù yě bèi tuīchí dào xiàbànnián le.",
+   "ar": "أيوه، والمشروع ده كمان اتأجل للنص التاني من السنة",
+   "bytes": 27264
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "zh-b2-day06-s03",
+   "zh": "要是当初申请了更多的资金，就不会这么被动了。",
+   "pinyin": "Yàoshì dāngchū shēnqǐng le gèng duō de zījīn, jiù bú huì zhème bèidòng le.",
+   "ar": "لو كنا طلبنا فلوس أكتر من الأول، ما كنا بقينا في الموقف ده",
+   "bytes": 32832
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "zh-b2-day06-s04",
+   "zh": "经理说他已经和总部沟通过了。",
+   "pinyin": "Jīnglǐ shuō tā yǐjīng hé zǒngbù gōutōng guò le.",
+   "ar": "المدير قال إنه كلم الإدارة الرئيسية خلاص",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "zh-b2-day06-s05",
+   "zh": "他有没有提到新的方案？",
+   "pinyin": "Tā yǒu méiyǒu tídào xīn de fāngàn?",
+   "ar": "هل هو اتكلم عن خطة جديدة؟",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "zh-b2-day06-s06",
+   "zh": "他告诉我们下个月会有一个详细的计划。",
+   "pinyin": "Tā gàosù wǒmen xià ge yuè huì yǒu yì ge xiángxì de jìhuà.",
+   "ar": "قالنا إن الشهر الجاي هيبقى في خطة مفصلة",
+   "bytes": 28032
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "zh-b2-day06-s07",
+   "zh": "尽管预算紧张，我们还是要保证质量。",
+   "pinyin": "Jǐnguǎn yùsuàn jǐnzhāng, wǒmen háishì yào bǎozhèng zhìliàng.",
+   "ar": "رغم إن الميزانية ضيقة، لازم نحافظ على الجودة",
+   "bytes": 28608
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "zh-b2-day06-s08",
+   "zh": "你说得对。假如质量下降，客户就会流失。",
+   "pinyin": "Nǐ shuō de duì. Jiǎrú zhìliàng xiàjiàng, kèhù jiù huì liúshī.",
+   "ar": "كلامك صح. لو الجودة نزلت، العملا هيمشوا",
+   "bytes": 32832
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "zh-b2-day06-s09",
+   "zh": "他要求我们每个人提交一份成本分析。",
+   "pinyin": "Tā yāoqiú wǒmen měi ge rén tíjiāo yí fèn chéngběn fēnxī.",
+   "ar": "هو طلب من كل واحد فينا يسلم تحليل تكاليف",
+   "bytes": 27648
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "zh-b2-day06-s10",
+   "zh": "我已经把报告发到他的邮箱了。",
+   "pinyin": "Wǒ yǐjīng bǎ bàogào fādào tā de yóuxiāng le.",
+   "ar": "أنا بعتت التقرير على إيميله خلاص",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "zh-b2-day06-s11",
+   "zh": "要是能按时完成，老板一定会满意的。",
+   "pinyin": "Yàoshì néng ànshí wánchéng, lǎobǎn yídìng huì mǎnyì de.",
+   "ar": "لو خلصنا في المعاد، المدير أكيد هيبقى مبسوط",
+   "bytes": 29568
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "zh-b2-day06-s12",
+   "zh": "由于人手不够，我们可能需要加班。",
+   "pinyin": "Yóuyú rénshǒu bú gòu, wǒmen kěnéng xūyào jiābān.",
+   "ar": "بسبب قلة الناس، ممكن نحتاج نشتغل ساعات زيادة",
+   "bytes": 26304
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "zh-b2-day06-s13",
+   "zh": "即使加班，我们也要在截止日期前完成。",
+   "pinyin": "Jíshǐ jiābān, wǒmen yě yào zài jiézhǐ rìqī qián wánchéng.",
+   "ar": "حتى لو اشتغلنا زيادة، لازم نخلص قبل الموعد النهائي",
+   "bytes": 28608
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "zh-b2-day06-s14",
+   "zh": "他说这次的表现会影响到年终的评估。",
+   "pinyin": "Tā shuō zhècì de biǎoxiàn huì yǐngxiǎng dào niánzhōng de pínggū.",
+   "ar": "هو قال إن الأداء ده هيأثر على تقييم آخر السنة",
+   "bytes": 29184
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "zh-b2-day06-s15",
+   "zh": "压力虽然大，但是这也是一次机会。",
+   "pinyin": "Yālì suīrán dà, dànshì zhè yě shì yí cì jīhuì.",
+   "ar": "الضغط كبير، بس دي كمان فرصة",
+   "bytes": 28032
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "zh-b2-day06-s16",
+   "zh": "不管多困难，我们都要试一试。",
+   "pinyin": "Bù guǎn duō kùnnán, wǒmen dōu yào shìyīshì.",
+   "ar": "مهما كان صعب، لازم نجرب",
+   "bytes": 23424
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "zh-b2-day06-s17",
+   "zh": "她解释说数据还需要再核实一遍。",
+   "pinyin": "Tā jiěshì shuō shùjù hái xūyào zài héshí yí biàn.",
+   "ar": "هي شرحت إن البيانات محتاجة تتراجع مرة كمان",
+   "bytes": 28224
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "zh-b2-day06-s18",
+   "zh": "既然这样，我们就再检查一遍吧。",
+   "pinyin": "Jìrán zhèyàng, wǒmen jiù zài jiǎnchá yí biàn ba.",
+   "ar": "طالما كده، نراجعها تاني",
+   "bytes": 22464
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "zh-b2-day06-s19",
+   "zh": "好，要是发现问题，马上告诉我。",
+   "pinyin": "Hǎo, yàoshì fāxiàn wèntí, mǎshàng gàosù wǒ.",
+   "ar": "تمام، لو لقيت مشكلة قوللي على طول",
+   "bytes": 23808
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "zh-b2-day06-s20",
+   "zh": "没问题，我们一定能按时完成。",
+   "pinyin": "Méi wèntí, wǒmen yídìng néng ànshí wánchéng.",
+   "ar": "مفيش مشكلة، أكيد هنخلص في المعاد",
+   "bytes": 23424
+  }
+ ]
+}

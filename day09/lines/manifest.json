@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "zh-b2-day09-s01",
+   "zh": "科学家们正在研究治疗这种疾病的新方法。",
+   "pinyin": "Kēxuéjiāmen zhèngzài yánjiū zhìliáo zhèzhǒng jíbìng de xīn fāngfǎ.",
+   "ar": "العلماء بيدرسوا طريقة جديدة لعلاج المرض ده",
+   "bytes": 31872
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "zh-b2-day09-s02",
+   "zh": "这项发明改变了人们的生活方式。",
+   "pinyin": "Zhèxiàng fāmíng gǎibiàn le rénmen de shēnghuó fāngshì.",
+   "ar": "الاختراع ده غيّر طريقة حياة الناس",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "zh-b2-day09-s03",
+   "zh": "太空探索需要大量的资金投入。",
+   "pinyin": "Tài kōng tànsuǒ xūyào dàliàng de zījīn tóurù.",
+   "ar": "استكشاف الفضاء محتاج استثمار ضخم",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "zh-b2-day09-s04",
+   "zh": "基因技术给医学带来了革命性的变化。",
+   "pinyin": "Jīyīn jìshù gěi yīxué dàilái le gémìngxìng de biànhuà.",
+   "ar": "تقنية الجينات عملت تغيير ثوري في الطب",
+   "bytes": 27264
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "zh-b2-day09-s05",
+   "zh": "实验结果证明了这个理论是正确的。",
+   "pinyin": "Shíyàn jiéguǒ zhèngmíng le zhège lǐlùn shì zhèngquè de.",
+   "ar": "نتايج التجربة أكدت إن النظرية دي صح",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "zh-b2-day09-s06",
+   "zh": "人工智能的发展速度超出了人们的想象。",
+   "pinyin": "Réngōng zhìnéng de fāzhǎn sùdù chāochū le rénmen de xiǎngxiàng.",
+   "ar": "سرعة تطور الذكاء الاصطناعي فاقت خيال الناس",
+   "bytes": 30144
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "zh-b2-day09-s07",
+   "zh": "科学家们发现了一颗新的行星。",
+   "pinyin": "Kēxuéjiāmen fāxiàn le yì kē xīn de xíngxīng.",
+   "ar": "العلماء اكتشفوا كوكب جديد",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "zh-b2-day09-s08",
+   "zh": "这项技术还处于试验阶段。",
+   "pinyin": "Zhèxiàng jìshù hái chǔyú shìyàn jiēduàn.",
+   "ar": "التقنية دي لسه في مرحلة التجارب",
+   "bytes": 22464
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "zh-b2-day09-s09",
+   "zh": "科学研究需要严谨的态度和长期的坚持。",
+   "pinyin": "Kēxué yánjiū xūyào yánjǐn de tàidù hé chángqī de jiānchí.",
+   "ar": "البحث العلمي محتاج دقة وصبر طويل",
+   "bytes": 37248
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "zh-b2-day09-s10",
+   "zh": "新能源技术有助于减少环境污染。",
+   "pinyin": "Xīn néngyuán jìshù yǒu zhùyú jiǎnshǎo huánjìng wūrǎn.",
+   "ar": "تقنية الطاقة الجديدة بتساعد في تقليل التلوث",
+   "bytes": 27648
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "zh-b2-day09-s11",
+   "zh": "这项研究得到了政府的大力支持。",
+   "pinyin": "Zhèxiàng yánjiū dedào le zhèngfǔ de dàlì zhīchí.",
+   "ar": "البحث ده خد دعم كبير من الحكومة",
+   "bytes": 24768
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "zh-b2-day09-s12",
+   "zh": "机器人可以完成许多危险的工作。",
+   "pinyin": "Jīqìrén kěyǐ wánchéng xǔduō wēixiǎn de gōngzuò.",
+   "ar": "الروبوتات تقدر تعمل الشغلانات الخطيرة كتير",
+   "bytes": 27264
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "zh-b2-day09-s13",
+   "zh": "量子计算机的运算速度非常快。",
+   "pinyin": "Liàngzǐ jìsuànjī de yùnsuàn sùdù fēicháng kuài.",
+   "ar": "سرعة حساب الكمبيوتر الكمي سريعة جداً",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "zh-b2-day09-s14",
+   "zh": "科技进步让人类的生活更加便利。",
+   "pinyin": "Kējì jìnbù ràng rénlèi de shēnghuó gèng jiā biànlì.",
+   "ar": "التقدم التكنولوجي بيخلي حياة الناس أسهل",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "zh-b2-day09-s15",
+   "zh": "这个实验室正在进行一项重要的研究。",
+   "pinyin": "Zhège shíyànshì zhèngzài jìnxíng yí xiàng zhòngyào de yánjiū.",
+   "ar": "المعمل ده بيعمل بحث مهم",
+   "bytes": 28224
+  }
+ ]
+}
