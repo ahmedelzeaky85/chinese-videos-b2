@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "zh-b2-day21-s01",
+   "zh": "双方都坚持自己的观点，谁也不让步。",
+   "pinyin": "Shuāngfāng dōu jiānchí zìjǐ de guāndiǎn, shuí yě bú ràngbù.",
+   "ar": "الطرفين متمسكين برأيهم ولا حد بيتنازل",
+   "bytes": 27264
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "zh-b2-day21-s02",
+   "zh": "他的论据很有说服力。",
+   "pinyin": "Tā de lùnjù hěn yǒu shuō fúlì.",
+   "ar": "حججه مقنعة جداً",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "zh-b2-day21-s03",
+   "zh": "我们不能只听一面之词。",
+   "pinyin": "Wǒmen bùnéng zhǐ tīng yí miànzhīcí.",
+   "ar": "ما ينفعش نسمع من طرف واحد بس",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "zh-b2-day21-s04",
+   "zh": "辩论的目的不是打败对方，而是寻求真理。",
+   "pinyin": "Biànlùn de mù de bú shì dǎbài duì fāng, érshì xúnqiú zhēnlǐ.",
+   "ar": "هدف النقاش مش إنك تغلب التاني، لكن إنك توصل للحقيقة",
+   "bytes": 36288
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "zh-b2-day21-s05",
+   "zh": "她用事实和数据说服了在场的每一个人。",
+   "pinyin": "Tā yòng shìshí hé shùjù shuōfú le zài chǎng de měi yì ge rén.",
+   "ar": "هي أقنعت كل الحاضرين بالحقايق والأرقام",
+   "bytes": 34752
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "zh-b2-day21-s06",
+   "zh": "这个问题有两种完全不同的看法。",
+   "pinyin": "Zhège wèntí yǒu liǎngzhǒng wánquán bù tóng de kànfǎ.",
+   "ar": "المسألة دي ليها رأيين مختلفين تماماً",
+   "bytes": 29568
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "zh-b2-day21-s07",
+   "zh": "你的话虽然有一定的道理，但是不够全面。",
+   "pinyin": "Nǐ dehuà suīrán yǒu yídìng de dàolǐ, dànshì bú gòu quánmiàn.",
+   "ar": "كلامك فيه شوية منطق بس مش كامل",
+   "bytes": 27072
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "zh-b2-day21-s08",
+   "zh": "经过一番讨论，大家终于达成了共识。",
+   "pinyin": "Jīngguò yì fān tǎolùn, dàjiā zhōngyú dáchéng le gòngshí.",
+   "ar": "بعد نقاش طويل، الكل وصل لاتفاق في الآخر",
+   "bytes": 32064
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "zh-b2-day21-s09",
+   "zh": "他擅长用简单的例子解释复杂的道理。",
+   "pinyin": "Tā shàncháng yòng jiǎndān de lìzi jiěshì fùzá de dàolǐ.",
+   "ar": "هو شاطر إنه يشرح الأفكار المعقدة بأمثلة بسيطة",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "zh-b2-day21-s10",
+   "zh": "我不得不承认你的分析很有道理。",
+   "pinyin": "Wǒ bù debù chéngrèn nǐ de fēnxī hěn yǒu dàolǐ.",
+   "ar": "لازم أعترف إن تحليلك منطقي فعلاً",
+   "bytes": 25344
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "zh-b2-day21-s11",
+   "zh": "任何观点都需要有证据支持。",
+   "pinyin": "Rènhé guāndiǎn dōu xūyào yǒu zhèngjù zhīchí.",
+   "ar": "أي رأي محتاج دليل يدعمه",
+   "bytes": 24192
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "zh-b2-day21-s12",
+   "zh": "我们需要从多个角度看待这个问题。",
+   "pinyin": "Wǒmen xūyào cóng duō ge jiǎodù kàndài zhège wèntí.",
+   "ar": "لازم نشوف المشكلة دي من أكتر من زاوية",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "zh-b2-day21-s13",
+   "zh": "他没有被对方的情绪所影响。",
+   "pinyin": "Tā méiyǒu bèi duì fāng de qíngxù suǒ yǐngxiǎng.",
+   "ar": "هو ما اتأثرش بعصبية الطرف التاني",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "zh-b2-day21-s14",
+   "zh": "讨论激烈并不意味着不尊重对方。",
+   "pinyin": "Tǎolùn jīliè bìng bú yìwèizhe bù zūnzhòng duì fāng.",
+   "ar": "النقاش الساخن مش معناه عدم احترام الطرف التاني",
+   "bytes": 26112
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "zh-b2-day21-s15",
+   "zh": "在做出决定之前，我们应该听取不同的意见。",
+   "pinyin": "Zài zuòchū juédìng zhīqián, wǒmen yīnggāi tīngqǔ bù tóng de yìjiàn.",
+   "ar": "قبل ما ناخد قرار، لازم نسمع آراء مختلفة",
+   "bytes": 31488
+  }
+ ]
+}

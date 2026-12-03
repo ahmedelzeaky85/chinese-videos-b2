@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "zh-b2-day23-s01",
+   "zh": "中国有五千年的悠久历史。",
+   "pinyin": "Zhōngguó yǒu wǔqiānnián de yōujiǔ lìshǐ.",
+   "ar": "الصين عندها تاريخ عريق خمس تلاف سنة",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "zh-b2-day23-s02",
+   "zh": "长城是世界历史上最伟大的建筑之一。",
+   "pinyin": "Chángchéng shì shìjiè lìshǐ shàng zuì wěidà de jiànzhù zhīyī.",
+   "ar": "سور الصين من أعظم المباني في تاريخ العالم",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "zh-b2-day23-s03",
+   "zh": "古代丝绸之路连接了东西方文明。",
+   "pinyin": "Gǔdài sīchóu zhīlù liánjiē le dōngxīfāng wénmíng.",
+   "ar": "طريق الحرير القديم ربط حضارات الشرق والغرب",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "zh-b2-day23-s04",
+   "zh": "这个遗址见证了一个王朝的兴衰。",
+   "pinyin": "Zhège yízhǐ jiànzhèng le yì ge wángcháo de xīngshuāi.",
+   "ar": "الموقع الأثري ده شاهد على صعود وسقوط سلالة",
+   "bytes": 28992
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "zh-b2-day23-s05",
+   "zh": "历史是一面镜子，可以让我们借鉴过去。",
+   "pinyin": "Lìshǐ shì yí miànjìngzi, kěyǐ ràng wǒmen jièjiàn guòqù.",
+   "ar": "التاريخ مراية نقدر نتعلم منها من الماضي",
+   "bytes": 33024
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "zh-b2-day23-s06",
+   "zh": "造纸术是中国古代的四大发明之一。",
+   "pinyin": "Zàozhǐshù shì Zhōngguó gǔdài de sìdà fāmíng zhīyī.",
+   "ar": "صناعة الورق من الاختراعات الأربعة العظيمة للصين القديمة",
+   "bytes": 28608
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "zh-b2-day23-s07",
+   "zh": "这座古城保存了许多明清时期的建筑。",
+   "pinyin": "Zhèzuò gǔchéng bǎocún le xǔduō míngqīng shíqī de jiànzhù.",
+   "ar": "المدينة القديمة دي محتفظة بمباني كتير من عصر مينج وتشينج",
+   "bytes": 33024
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "zh-b2-day23-s08",
+   "zh": "考古学家在这里发现了古代文明的遗迹。",
+   "pinyin": "Kǎogǔ xuéjiā zài zhèlǐ fāxiàn le gǔdài wénmíng de yíjì.",
+   "ar": "علماء الآثار اكتشفوا هنا بقايا حضارة قديمة",
+   "bytes": 29184
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "zh-b2-day23-s09",
+   "zh": "每个文明都有自己独特的文化传统。",
+   "pinyin": "Měi ge wénmíng dōu yǒu zìjǐ dútè de wénhuà chuántǒng.",
+   "ar": "كل حضارة عندها تقاليدها الثقافية الخاصة",
+   "bytes": 30144
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "zh-b2-day23-s10",
+   "zh": "历史不应该被遗忘，而应该被铭记。",
+   "pinyin": "Lìshǐ bù yīnggāi bèi yíwàng, ér yīnggāi bèi míngjì.",
+   "ar": "التاريخ ما ينفعش يتنسى، لازم يفتكر",
+   "bytes": 28608
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "zh-b2-day23-s11",
+   "zh": "这个朝代的科技和经济都非常发达。",
+   "pinyin": "Zhège cháodài de kējì hé jīngjì dōu fēicháng fādá.",
+   "ar": "السلالة دي كانت متقدمة جداً في العلوم والاقتصاد",
+   "bytes": 27264
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "zh-b2-day23-s12",
+   "zh": "古代哲学家们的思想至今仍有影响。",
+   "pinyin": "Gǔdài zhéxuéjiāmen de sīxiǎng zhìjīn réng yǒu yǐngxiǎng.",
+   "ar": "أفكار الفلاسفة القدامى لسه مؤثرة لحد النهارده",
+   "bytes": 30144
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "zh-b2-day23-s13",
+   "zh": "战争给人类带来了巨大的灾难。",
+   "pinyin": "Zhànzhēng gěi rénlèi dàilái le jùdà de zāinàn.",
+   "ar": "الحروب جابت كوارث كبيرة للبشرية",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "zh-b2-day23-s14",
+   "zh": "和平与发展是当今世界的主题。",
+   "pinyin": "Hépíng yǔ fāzhǎn shì dāngjīn shìjiè de zhǔtí.",
+   "ar": "السلام والتنمية هما موضوع العالم دلوقتي",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "zh-b2-day23-s15",
+   "zh": "了解历史有助于我们更好地理解现在。",
+   "pinyin": "Liǎojiě lìshǐ yǒu zhùyú wǒmen gèng hǎo dì lǐjiě xiànzài.",
+   "ar": "معرفة التاريخ بتساعدنا نفهم الحاضر أحسن",
+   "bytes": 32064
+  }
+ ]
+}

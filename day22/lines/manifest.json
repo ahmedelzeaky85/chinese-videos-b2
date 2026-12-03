@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "zh-b2-day22-s01",
+   "zh": "这首诗表达了诗人对家乡的思念。",
+   "pinyin": "Zhèshǒu shī biǎodá le shīrén duì jiāxiāng de sīniàn.",
+   "ar": "القصيدة دي بتعبّر عن حنين الشاعر لبلده",
+   "bytes": 29184
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "zh-b2-day22-s02",
+   "zh": "鲁迅是中国现代文学的重要作家。",
+   "pinyin": "Lǔxùn shì Zhōngguó xiàndài wénxué de zhòngyào zuòjiā.",
+   "ar": "لو شون من أهم كتاب الأدب الصيني الحديث",
+   "bytes": 26688
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "zh-b2-day22-s03",
+   "zh": "这部小说描写了一个普通人的一生。",
+   "pinyin": "Zhèbù xiǎoshuō miáoxiě le yì ge pǔtōngrén de yì shēng.",
+   "ar": "الرواية دي بتوصف حياة شخص عادي",
+   "bytes": 24192
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "zh-b2-day22-s04",
+   "zh": "诗歌的魅力在于它简洁而深刻的语言。",
+   "pinyin": "Shīgē de mèilì zài yú tā jiǎnjié ér shēnkè de yǔyán.",
+   "ar": "جمال الشعر في لغته البسيطة والعميقة",
+   "bytes": 33408
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "zh-b2-day22-s05",
+   "zh": "他每天坚持写作，终于完成了第一部长篇小说。",
+   "pinyin": "Tā měitiān jiānchí xiězuò, zhōngyú wánchéng le dì yībù chángpiān xiǎoshuō.",
+   "ar": "هو بيكتب كل يوم وفي الآخر خلص أول رواية طويلة ليه",
+   "bytes": 33792
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "zh-b2-day22-s06",
+   "zh": "文学作品能够反映一个时代的风貌。",
+   "pinyin": "Wénxué zuòpǐn nénggòu fǎnyìng yì ge shídài de fēngmào.",
+   "ar": "الأعمال الأدبية تقدر تعكس صورة العصر",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "zh-b2-day22-s07",
+   "zh": "这个故事的结局出乎所有人的意料。",
+   "pinyin": "Zhège gùshì de jiéjú chūhū suǒyǒurén de yìliào.",
+   "ar": "نهاية القصة دي جات عكس توقعات الكل",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "zh-b2-day22-s08",
+   "zh": "她喜欢用诗歌记录自己的情感。",
+   "pinyin": "Tā xǐhuān yòng shīgē jìlù zìjǐ de qínggǎn.",
+   "ar": "هي بتحب تسجل مشاعرها بالشعر",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "zh-b2-day22-s09",
+   "zh": "这部作品的文字优美，读起来让人陶醉。",
+   "pinyin": "Zhèbù zuòpǐn de wénzì yōuměi, dú qǐlái ràng rén táozuì.",
+   "ar": "كلمات العمل ده جميلة وبتخلي القاري يستمتع",
+   "bytes": 28608
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "zh-b2-day22-s10",
+   "zh": "好的文学作品能够跨越时间和空间。",
+   "pinyin": "Hǎo de wénxué zuòpǐn nénggòu kuàyuè shíjiān hé kōngjiān.",
+   "ar": "الأدب الكويس يقدر يعدي حدود الزمن والمكان",
+   "bytes": 31488
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "zh-b2-day22-s11",
+   "zh": "他的散文充满了对生活的热爱。",
+   "pinyin": "Tā de sǎnwén chōngmǎn le duì shēnghuó de rèài.",
+   "ar": "مقالاته مليانة حب للحياة",
+   "bytes": 26304
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "zh-b2-day22-s12",
+   "zh": "这本书出版后引起了巨大的反响。",
+   "pinyin": "Zhè běnshū chūbǎn hòu yǐnqǐ le jùdà de fǎnxiǎng.",
+   "ar": "الكتاب ده بعد ما اتنشر عمل صدى كبير",
+   "bytes": 27648
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "zh-b2-day22-s13",
+   "zh": "诗歌朗诵会在文化中心举行。",
+   "pinyin": "Shīgē lǎngsòng huì zài wénhuà zhōngxīn jǔxíng.",
+   "ar": "أمسية الشعر اتعملت في المركز الثقافي",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "zh-b2-day22-s14",
+   "zh": "作家的责任是记录时代的变迁。",
+   "pinyin": "Zuòjiā de zérèn shì jìlù shídài de biànqiān.",
+   "ar": "مسؤولية الكاتب إنه يسجل تغيرات العصر",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "zh-b2-day22-s15",
+   "zh": "这部戏剧在舞台上已经演出了几百场。",
+   "pinyin": "Zhèbù xìjù zài wǔtái shàng yǐjīng yǎnchū le jǐbǎi chǎng.",
+   "ar": "المسرحية دي اتعرضت على المسرح مئات المرات",
+   "bytes": 34368
+  }
+ ]
+}

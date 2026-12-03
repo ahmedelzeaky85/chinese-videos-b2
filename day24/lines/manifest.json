@@ -1,0 +1,188 @@
+{
+ "level": "b2",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "zh-b2-day24-s01",
+   "zh": "莎拉，最近在看什么书？",
+   "pinyin": "Shālā, zuìjìn zài kàn shénme shū?",
+   "ar": "سارة، بتقراي إيه الفترة دي؟",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "zh-b2-day24-s02",
+   "zh": "在读一本关于历史的书，非常有意思。",
+   "pinyin": "Zài dú yì běn guānyú lìshǐ de shū, fēicháng yǒuyìsi.",
+   "ar": "بقرا كتاب عن التاريخ، ممتع جداً",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "zh-b2-day24-s03",
+   "zh": "中国有五千年的悠久历史，值得好好研究。",
+   "pinyin": "Zhōngguó yǒu wǔqiānnián de yōujiǔ lìshǐ, zhíde hǎohǎo yánjiū.",
+   "ar": "الصين عندها تاريخ عريق خمس تلاف سنة، يستاهل الدراسة",
+   "bytes": 42624
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "zh-b2-day24-s04",
+   "zh": "是啊，古代丝绸之路连接了东西方文明。",
+   "pinyin": "Shì a, gǔdài sīchóu zhīlù liánjiē le dōngxīfāng wénmíng.",
+   "ar": "أيوه، طريق الحرير القديم ربط حضارات الشرق والغرب",
+   "bytes": 34944
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "zh-b2-day24-s05",
+   "zh": "历史是一面镜子，可以让我们借鉴过去。",
+   "pinyin": "Lìshǐ shì yí miànjìngzi, kěyǐ ràng wǒmen jièjiàn guòqù.",
+   "ar": "التاريخ مراية نتعلم منها من الماضي",
+   "bytes": 35712
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "zh-b2-day24-s06",
+   "zh": "你觉得人生的意义是什么？",
+   "pinyin": "Nǐ juéde rénshēng de yìyì shì shénme?",
+   "ar": "إنت شايف إيه معنى الحياة؟",
+   "bytes": 19584
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "zh-b2-day24-s07",
+   "zh": "我觉得幸福不在于拥有多少，而在于知足。",
+   "pinyin": "Wǒ juéde xìngfú bú zài yú yōngyǒu duōshǎo, ér zài yú zhīzú.",
+   "ar": "أنا شايف إن السعادة مش في امتلاك الكتير، لكن في القناعة",
+   "bytes": 36672
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "zh-b2-day24-s08",
+   "zh": "说得好。失败是成功之母，你不这么认为吗？",
+   "pinyin": "Shuō dehǎo. Shībài shì chénggōng zhīmǔ, nǐ bú zhème rènwéi ma?",
+   "ar": "كلام جميل. الفشل أم النجاح، مش كده؟",
+   "bytes": 35328
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "zh-b2-day24-s09",
+   "zh": "当然，每次失败都是一次学习的机会。",
+   "pinyin": "Dāngrán, měi cì shībài dōu shì yí cì xuéxí de jīhuì.",
+   "ar": "أكيد، كل فشل هو فرصة للتعلم",
+   "bytes": 32448
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "zh-b2-day24-s10",
+   "zh": "真正的朋友会在你困难的时候支持你。",
+   "pinyin": "Zhēnzhèng de péngyǒu huì zài nǐ kùnnán de shíhòu zhīchí nǐ.",
+   "ar": "الصاحب الحقيقي بيساندك في وقت الشدة",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "zh-b2-day24-s11",
+   "zh": "信任是任何关系的基础。",
+   "pinyin": "Xìnrèn shì rènhé guānxì de jīchǔ.",
+   "ar": "الثقة هي أساس أي علاقة",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "zh-b2-day24-s12",
+   "zh": "有时候沟通比沉默更能解决问题。",
+   "pinyin": "Yǒushíhòu gōutōng bǐ chénmò gèng néng jiějué wèntí.",
+   "ar": "أحياناً الكلام بيحل المشاكل أحسن من السكوت",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "zh-b2-day24-s13",
+   "zh": "你毕业后有什么打算？留在国内还是出国？",
+   "pinyin": "Nǐ bìyè hòu yǒu shénme dǎsuàn? Liúzài guónèi háishì chūguó?",
+   "ar": "عندك نية تعملي إيه بعد التخرج؟ تفضلي هنا ولا تسافري؟",
+   "bytes": 32064
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "zh-b2-day24-s14",
+   "zh": "我还没决定，两种选择各有利弊。",
+   "pinyin": "Wǒ hái méi juédìng, liǎngzhǒng xuǎnzé gèyǒu lìbì.",
+   "ar": "لسه ما قررتش، الاختيارين ليهم مميزات وعيوب",
+   "bytes": 26112
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "zh-b2-day24-s15",
+   "zh": "在国外生活需要很强的适应能力。",
+   "pinyin": "Zài guówài shēnghuó xūyào hěn qiáng de shìyìng nénglì.",
+   "ar": "العيشة بره محتاجة قدرة كبيرة على التأقلم",
+   "bytes": 30912
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "zh-b2-day24-s16",
+   "zh": "是的，语言和文化都是挑战。",
+   "pinyin": "Shì de, yǔyán hé wénhuà dōu shì tiǎozhàn.",
+   "ar": "أيوه، اللغة والثقافة تحديات",
+   "bytes": 28608
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "zh-b2-day24-s17",
+   "zh": "无论选择什么，只要努力就一定会有收获。",
+   "pinyin": "Wúlùn xuǎnzé shénme, zhǐyào nǔlì jiù yídìng huì yǒu shōuhuò.",
+   "ar": "مهما اخترتي، طالما بتجتهدي أكيد هيكون في نتيجة",
+   "bytes": 33984
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "zh-b2-day24-s18",
+   "zh": "机会总是留给有准备的人。",
+   "pinyin": "Jīhuì zǒngshì liúgěi yǒu zhǔnbèi de rén.",
+   "ar": "الفرص دايماً للناس المستعدين",
+   "bytes": 23424
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "zh-b2-day24-s19",
+   "zh": "那我们就一起加油吧！",
+   "pinyin": "Nà wǒmen jiù yìqǐ jiāyóu ba!",
+   "ar": "يبقى نجتهد مع بعض!",
+   "bytes": 17472
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "zh-b2-day24-s20",
+   "zh": "好，未来掌握在我们自己手中。",
+   "pinyin": "Hǎo, wèilái zhǎngwò zài wǒmen zìjǐ shǒuzhōng.",
+   "ar": "تمام، المستقبل في إيدينا إحنا",
+   "bytes": 23808
+  }
+ ]
+}
