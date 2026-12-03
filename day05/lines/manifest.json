@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "zh-b2-day05-s01",
+   "zh": "我们部门今年的业绩比去年增长了百分之二十。",
+   "pinyin": "Wǒmen bùmén jīnnián de yèjì bǐ qùnián zēngzhǎng le bǎifēnzhīèrshí.",
+   "ar": "قسمنا السنة دي حقق نمو عشرين في المية عن السنة اللي فاتت",
+   "bytes": 32832
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "zh-b2-day05-s02",
+   "zh": "经理要求每个员工按时提交周报。",
+   "pinyin": "Jīnglǐ yāoqiú měi ge yuángōng ànshí tíjiāo zhōubào.",
+   "ar": "المدير طلب من كل موظف يسلم التقرير الأسبوعي في معاده",
+   "bytes": 28224
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "zh-b2-day05-s03",
+   "zh": "这个项目的预算严重超支了。",
+   "pinyin": "Zhège xiàngmù de yùsuàn yánzhòng chāozhī le.",
+   "ar": "ميزانية المشروع ده اتخطت بشكل كبير",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "zh-b2-day05-s04",
+   "zh": "公司决定提拔他为销售总监。",
+   "pinyin": "Gōngsī juédìng tíbá tā wèi xiāoshòu zǒngjiān.",
+   "ar": "الشركة قررت ترقّيه لمدير مبيعات",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "zh-b2-day05-s05",
+   "zh": "我们必须在截止日期前完成所有工作。",
+   "pinyin": "Wǒmen bìxū zài jiézhǐ rìqī qián wánchéng suǒyǒu gōngzuò.",
+   "ar": "لازم نخلص كل الشغل قبل الموعد النهائي",
+   "bytes": 31872
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "zh-b2-day05-s06",
+   "zh": "他负责协调各个部门之间的合作。",
+   "pinyin": "Tā fùzé xiétiáo gè ge bùmén zhījiān de hézuò.",
+   "ar": "هو مسؤول عن التنسيق بين الأقسام",
+   "bytes": 24384
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "zh-b2-day05-s07",
+   "zh": "会议讨论了如何提高工作效率的问题。",
+   "pinyin": "Huìyì tǎolùn le rúhé tígāo gōngzuò xiàolǜ de wèntí.",
+   "ar": "الاجتماع ناقش إزاي نحسّن كفاءة الشغل",
+   "bytes": 27648
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "zh-b2-day05-s08",
+   "zh": "她因为工作出色而获得了晋升。",
+   "pinyin": "Tā yīnwèi gōngzuò chūsè ér huòdé le jìnshēng.",
+   "ar": "هي خدت ترقية عشان شغلها ممتاز",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "zh-b2-day05-s09",
+   "zh": "这份合同需要双方签字才能生效。",
+   "pinyin": "Zhèfèn hétóng xūyào shuāngfāng qiānzì cáinéng shēngxiào.",
+   "ar": "العقد ده محتاج توقيع الطرفين علشان يسري",
+   "bytes": 28224
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "zh-b2-day05-s10",
+   "zh": "我们公司正在招聘有经验的工程师。",
+   "pinyin": "Wǒmen gōngsī zhèngzài zhāopìn yǒu jīngyàn de gōngchéngshī.",
+   "ar": "شركتنا بتدوّر على مهندسين عندهم خبرة",
+   "bytes": 29184
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "zh-b2-day05-s11",
+   "zh": "他提出了一个降低成本的新方案。",
+   "pinyin": "Tā tíchū le yì ge jiàngdī chéngběn de xīn fāngàn.",
+   "ar": "هو قدّم خطة جديدة لتقليل التكاليف",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "zh-b2-day05-s12",
+   "zh": "员工们对新规定有些不满。",
+   "pinyin": "Yuángōngmen duì xīn guīdìng yǒuxiē bù mǎn.",
+   "ar": "الموظفين عندهم شوية اعتراض على القواعد الجديدة",
+   "bytes": 20352
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "zh-b2-day05-s13",
+   "zh": "老板强调团队合作的重要性。",
+   "pinyin": "Lǎobǎn qiángdiào tuánduì hézuò de zhòngyàoxìng.",
+   "ar": "المدير أكد على أهمية الشغل الجماعي",
+   "bytes": 22464
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "zh-b2-day05-s14",
+   "zh": "这个决定关系到公司的长远发展。",
+   "pinyin": "Zhège juédìng guānxì dào gōngsī de chángyuǎn fāzhǎn.",
+   "ar": "القرار ده مرتبط بمستقبل الشركة على المدى الطويل",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "zh-b2-day05-s15",
+   "zh": "她主动承担了最困难的任务。",
+   "pinyin": "Tā zhǔdòng chéngdān le zuì kùnnán de rènwù.",
+   "ar": "هي من نفسها اتكلفت بأصعب مهمة",
+   "bytes": 21312
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 3,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "zh-b2-day03-s01",
+   "zh": "他说他明天要来参加我们的会议。",
+   "pinyin": "Tā shuō tā míngtiān yào lái cānjiā wǒmen de huìyì.",
+   "ar": "هو قال إنه هيجي بكرة لاجتماعنا",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "zh-b2-day03-s02",
+   "zh": "老师告诉我们考试改到星期五了。",
+   "pinyin": "Lǎoshī gàosù wǒmen kǎoshì gǎi dào xīngqīwǔ le.",
+   "ar": "المدرس قالنا إن الامتحان اتنقل ليوم الجمعة",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "zh-b2-day03-s03",
+   "zh": "她问我是否去过北京。",
+   "pinyin": "Tā wèn wǒ shìfǒu qùguò Běijīng.",
+   "ar": "هي سألتني لو كنت رحت بكين قبل كده",
+   "bytes": 19008
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "zh-b2-day03-s04",
+   "zh": "他承认自己在工作上犯了一个错误。",
+   "pinyin": "Tā chéngrèn zìjǐ zài gōngzuò shàngfàn le yì ge cuòwù.",
+   "ar": "هو اعترف إنه غلط غلطة في شغله",
+   "bytes": 29952
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "zh-b2-day03-s05",
+   "zh": "经理表示公司明年会扩大规模。",
+   "pinyin": "Jīnglǐ biǎoshì gōngsī míngnián huì kuòdà guīmó.",
+   "ar": "المدير قال إن الشركة هتوسع السنة الجاية",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "zh-b2-day03-s06",
+   "zh": "她解释说迟到是因为路上堵车。",
+   "pinyin": "Tā jiěshì shuō chídào shìyīnwèi lùshàng dǔchē.",
+   "ar": "هي شرحت إنها اتأخرت عشان زحمة الطريق",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "zh-b2-day03-s07",
+   "zh": "他们声称这个产品是纯天然的。",
+   "pinyin": "Tāmen shēngchēng zhège chǎnpǐn shì chúntiānrán de.",
+   "ar": "هما بيدّعوا إن المنتج ده طبيعي مية في المية",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "zh-b2-day03-s08",
+   "zh": "他答应我月底之前还清欠款。",
+   "pinyin": "Tā dāyìng wǒ yuèdǐ zhīqián hái qīng qiànkuǎn.",
+   "ar": "هو وعدني إنه هيرجع الفلوس اللي عليه قبل آخر الشهر",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "zh-b2-day03-s09",
+   "zh": "医生嘱咐他一定要按时吃药。",
+   "pinyin": "Yīshēng zhǔfù tā yídìng yào ànshí chīyào.",
+   "ar": "الدكتور وصّاه إنه لازم ياخد الدوا في معاده",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "zh-b2-day03-s10",
+   "zh": "她抱怨说这里的物价越来越贵了。",
+   "pinyin": "Tā bàoyuàn shuō zhèlǐ de wùjià yuèláiyuè guì le.",
+   "ar": "هي بتشتكي إن الأسعار هنا بتغلى أكتر وأكتر",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "zh-b2-day03-s11",
+   "zh": "他否认自己曾经见过那个人。",
+   "pinyin": "Tā fǒurèn zìjǐ céngjīng jiànguò nàge rén.",
+   "ar": "هو نفى إنه شاف الشخص ده قبل كده",
+   "bytes": 24768
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "zh-b2-day03-s12",
+   "zh": "导游提醒我们不要忘记带护照。",
+   "pinyin": "Dǎoyóu tíxǐng wǒmen búyào wàngjì dài hùzhào.",
+   "ar": "المرشد فكّرنا ما ننساش الباسبور",
+   "bytes": 25152
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "zh-b2-day03-s13",
+   "zh": "朋友劝我不要再熬夜了。",
+   "pinyin": "Péngyǒu quàn wǒ búyào zài áoyè le.",
+   "ar": "صاحبي نصحني ما اسهرش تاني",
+   "bytes": 21312
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "zh-b2-day03-s14",
+   "zh": "他要求公司给他一个合理的解释。",
+   "pinyin": "Tā yāoqiú gōngsī gěi tā yì ge hélǐ de jiěshì.",
+   "ar": "هو طلب من الشركة تفسير منطقي",
+   "bytes": 22272
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "zh-b2-day03-s15",
+   "zh": "她告诉我她已经把机票订好了。",
+   "pinyin": "Tā gàosù wǒ tā yǐjīng bǎ jīpiào dìng hǎo le.",
+   "ar": "هي قالتلي إنها حجزت تذاكر الطيارة خلاص",
+   "bytes": 22464
+  }
+ ]
+}

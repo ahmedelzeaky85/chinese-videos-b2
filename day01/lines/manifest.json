@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 1,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "zh-b2-day01-s01",
+   "zh": "新机场预计明年建成。",
+   "pinyin": "Xīn jīchǎng yùjì míngnián jiànchéng.",
+   "ar": "من المتوقع إن المطار الجديد يتخلص السنة الجاية",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "zh-b2-day01-s02",
+   "zh": "这份报告已经被送到经理办公室了。",
+   "pinyin": "Zhèfèn bàogào yǐjīng bèi sòngdào jīnglǐ bàngōngshì le.",
+   "ar": "التقرير ده اتبعت لمكتب المدير خلاص",
+   "bytes": 23808
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "zh-b2-day01-s03",
+   "zh": "这个问题正在被专家们研究。",
+   "pinyin": "Zhège wèntí zhèngzài bèi zhuānjiāmen yánjiū.",
+   "ar": "المشكلة دي الخبراء بيدرسوها دلوقتي",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "zh-b2-day01-s04",
+   "zh": "他的小说被翻译成好几种语言。",
+   "pinyin": "Tā de xiǎoshuō bèi fānyìchéng hǎojǐzhǒng yǔyán.",
+   "ar": "روايته اتترجمت لكتير لغات",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "zh-b2-day01-s05",
+   "zh": "这条规定为大多数人所接受。",
+   "pinyin": "Zhè tiáo guīdìng wèi dàduōshù rén suǒ jiēshòu.",
+   "ar": "القاعدة دي اتقبلها أغلب الناس",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "zh-b2-day01-s06",
+   "zh": "那栋旧楼将于下个月被拆除。",
+   "pinyin": "Nàdòng jiùlóu jiāng yú xià ge yuè bèi chāichú.",
+   "ar": "العمارة القديمة دي هتتهد الشهر الجاي",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "zh-b2-day01-s07",
+   "zh": "会议被推迟到下周举行。",
+   "pinyin": "Huìyì bèi tuīchí dào xiàzhōu jǔxíng.",
+   "ar": "الاجتماع اتأجل للأسبوع الجاي",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "zh-b2-day01-s08",
+   "zh": "这些孩子被老师送到了医院。",
+   "pinyin": "Zhèxiē háizi bèi lǎoshī sòngdào le yīyuàn.",
+   "ar": "الأطفال دول المدرس ودّاهم المستشفى",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "zh-b2-day01-s09",
+   "zh": "他的建议没有被大家接受。",
+   "pinyin": "Tā de jiànyì méiyǒu bèi dàjiā jiēshòu.",
+   "ar": "اقتراحه ما اتقبلش من الناس",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "zh-b2-day01-s10",
+   "zh": "这项技术已广泛应用于医疗领域。",
+   "pinyin": "Zhèxiàng jìshù yǐ guǎngfàn yìngyòng yú yīliáo lǐngyù.",
+   "ar": "التقنية دي بتتستخدم على نطاق واسع في المجال الطبي",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "zh-b2-day01-s11",
+   "zh": "事故的发生原因正在调查中。",
+   "pinyin": "Shìgù de fāshēng yuányīn zhèngzài diàochá zhōng.",
+   "ar": "سبب الحادثة لسه بيتحقق فيه",
+   "bytes": 25344
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "zh-b2-day01-s12",
+   "zh": "这部电影受到观众的热烈欢迎。",
+   "pinyin": "Zhèbù diànyǐng shòudào guānzhòng de rèliè huānyíng.",
+   "ar": "الفيلم ده الجمهور استقبله استقبال حافل",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "zh-b2-day01-s13",
+   "zh": "被盗的财物已经全部找回。",
+   "pinyin": "Bèidào de cáiwù yǐjīng quánbù zhǎohuí.",
+   "ar": "الحاجات المسروقة اترجعت كلها",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "zh-b2-day01-s14",
+   "zh": "这次活动是由学生会组织的。",
+   "pinyin": "Zhècì huódòng shì yóu xué shēnghuì zǔzhī de.",
+   "ar": "النشاط ده نظمه اتحاد الطلبة",
+   "bytes": 22464
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "zh-b2-day01-s15",
+   "zh": "古城区禁止机动车通行。",
+   "pinyin": "Gǔchéngqū jìnzhǐ jīdòngchē tōngxíng.",
+   "ar": "منطقة البلد القديمة ممنوع فيها العربيات",
+   "bytes": 21888
+  }
+ ]
+}

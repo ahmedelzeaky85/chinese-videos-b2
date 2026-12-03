@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "zh-b2-day02-s01",
+   "zh": "要是当时早点出门，我们就不会错过火车了。",
+   "pinyin": "Yàoshì dāngshí zǎodiǎn chūmén, wǒmen jiù bú huì cuòguò huǒchē le.",
+   "ar": "لو كنا طلعنا بدري ساعتها، ما كانش ضاع منا القطر",
+   "bytes": 33408
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "zh-b2-day02-s02",
+   "zh": "如果我是你，我会接受这个机会。",
+   "pinyin": "Rúguǒ wǒ shì nǐ, wǒ huì jiēshòu zhège jīhuì.",
+   "ar": "لو كنت مكانك، كنت قبلت الفرصة دي",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "zh-b2-day02-s03",
+   "zh": "要是我当初更努力一点，现在就不会这么后悔了。",
+   "pinyin": "Yàoshì wǒ dāngchū gèng nǔlì yì diǎn, xiànzài jiù bú huì zhème hòuhuǐ le.",
+   "ar": "لو كنت اجتهدت أكتر من الأول، ما كنتش ندمت كده دلوقتي",
+   "bytes": 34752
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "zh-b2-day02-s04",
+   "zh": "假如没有你的帮助，我不可能完成这个项目。",
+   "pinyin": "Jiǎrú méiyǒu nǐ de bāngzhù, wǒ bù kěnéng wánchéng zhège xiàngmù.",
+   "ar": "من غير مساعدتك، ما كنتش أقدر أخلص المشروع ده",
+   "bytes": 30144
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "zh-b2-day02-s05",
+   "zh": "要是明天下雨，比赛就取消。",
+   "pinyin": "Yàoshì míngtiān xiàyǔ, bǐ sài jiù qǔxiāo.",
+   "ar": "لو بكرة مطرت، الماتش هيتلغي",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "zh-b2-day02-s06",
+   "zh": "早知道这么麻烦，我就不来了。",
+   "pinyin": "Zǎo zhīdào zhème máfán, wǒ jiù bù lái le.",
+   "ar": "لو كنت أعرف إنها هتبقى معقدة كده، ما كنتش جيت",
+   "bytes": 21504
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "zh-b2-day02-s07",
+   "zh": "如果我有钱，我就环游世界。",
+   "pinyin": "Rúguǒ wǒ yǒu qián, wǒ jiù huányóu shìjiè.",
+   "ar": "لو معايا فلوس، هسافر حوالين العالم",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "zh-b2-day02-s08",
+   "zh": "要不是交通堵塞，我们早就到了。",
+   "pinyin": "Yào bú shì jiāotōng dǔsè, wǒmen zǎojiù dào le.",
+   "ar": "لولا زحمة المرور، كنا وصلنا من زمان",
+   "bytes": 25152
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "zh-b2-day02-s09",
+   "zh": "要是你能来，那该多好啊。",
+   "pinyin": "Yàoshì nǐ néng lái, nàgāi duō hǎo a.",
+   "ar": "لو تقدر تيجي، يبقى كده أحسن حاجة",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "zh-b2-day02-s10",
+   "zh": "假如地球停止转动，会发生什么事呢？",
+   "pinyin": "Jiǎrú dìqiú tíngzhǐ zhuǎndòng, huì fāshēng shénme shì ne?",
+   "ar": "لو الأرض وقفت تلف، إيه اللي ممكن يحصل؟",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "zh-b2-day02-s11",
+   "zh": "要是他当时听了医生的建议，病情就不会恶化。",
+   "pinyin": "Yàoshì tā dāngshí tīng le yīshēng de jiànyì, bìngqíng jiù bú huì èhuà.",
+   "ar": "لو كان سمع نصيحة الدكتور ساعتها، حالته ما كانتش ساءت",
+   "bytes": 33408
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "zh-b2-day02-s12",
+   "zh": "如果让我再选一次，我还是会选择这个专业。",
+   "pinyin": "Rúguǒ ràng wǒ zài xuǎn yí cì, wǒ háishì huì xuǎnzé zhège zhuānyè.",
+   "ar": "لو أختار تاني، برضه هختار التخصص ده",
+   "bytes": 31104
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "zh-b2-day02-s13",
+   "zh": "要是大家都这么想，问题就好解决了。",
+   "pinyin": "Yàoshì dàjiā dōu zhème xiǎng, wèntí jiù hǎo jiějué le.",
+   "ar": "لو كل الناس بتفكر كده، المشكلة هتتحل بسهولة",
+   "bytes": 26304
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "zh-b2-day02-s14",
+   "zh": "假如没有空气，人类就无法生存。",
+   "pinyin": "Jiǎrú méiyǒu kōngqì, rénlèi jiù wúfǎ shēngcún.",
+   "ar": "لو مفيش هوا، الإنسان مش هيعرف يعيش",
+   "bytes": 28608
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "zh-b2-day02-s15",
+   "zh": "要是我年轻十岁，我一定去学冲浪。",
+   "pinyin": "Yàoshì wǒ niánqīng shísuì, wǒ yídìng qùxué chōnglàng.",
+   "ar": "لو كنت أصغر بعشر سنين، أكيد كنت اتعلمت ركوب الأمواج",
+   "bytes": 25344
+  }
+ ]
+}

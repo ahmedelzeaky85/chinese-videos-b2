@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "zh-b2-day04-s01",
+   "zh": "尽管工作很忙，他还是坚持每天锻炼。",
+   "pinyin": "Jǐnguǎn gōngzuò hěn máng, tā háishì jiānchí měitiān duànliàn.",
+   "ar": "رغم إن الشغل كتير، هو لسه بيتمرن كل يوم",
+   "bytes": 31872
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "zh-b2-day04-s02",
+   "zh": "虽然这个方案有风险，但是值得一试。",
+   "pinyin": "Suīrán zhège fāngàn yǒu fēngxiǎn, dànshì zhíde yí shì.",
+   "ar": "رغم إن الخطة دي فيها مخاطرة، بس تستاهل نجربها",
+   "bytes": 30144
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "zh-b2-day04-s03",
+   "zh": "即使下雨，比赛也要照常进行。",
+   "pinyin": "Jíshǐ xiàyǔ, bǐ sài yě yào zhàocháng jìnxíng.",
+   "ar": "حتى لو مطرت، الماتش هيكمل عادي",
+   "bytes": 32832
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "zh-b2-day04-s04",
+   "zh": "不管别人怎么说，我都不会改变主意。",
+   "pinyin": "Bù guǎn biérén zěnme shuō, wǒ dōu bú huì gǎibiàn zhǔyì.",
+   "ar": "مهما الناس قالت، أنا مش هغير رأيي",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "zh-b2-day04-s05",
+   "zh": "由于天气原因，航班被取消了。",
+   "pinyin": "Yóuyú tiānqì yuányīn, hángbān bèi qǔxiāo le.",
+   "ar": "بسبب الجو، الرحلة اتلغت",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "zh-b2-day04-s06",
+   "zh": "既然大家都同意，那就这么定了。",
+   "pinyin": "Jìrán dàjiā dōu tóngyì, nà jiù zhème dìng le.",
+   "ar": "طالما الكل موافق، يبقى اتفقنا كده",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "zh-b2-day04-s07",
+   "zh": "尽管他很有钱，却生活得很简朴。",
+   "pinyin": "Jǐnguǎn tā hěn yǒu qián, què shēnghuó de hěn jiǎnpiáo.",
+   "ar": "رغم إنه غني، بس عايش حياة بسيطة",
+   "bytes": 26304
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "zh-b2-day04-s08",
+   "zh": "之所以选择这个专业，是因为对它感兴趣。",
+   "pinyin": "Zhīsuǒyǐ xuǎnzé zhège zhuānyè, shìyīnwèi duì tā gǎnxìngqù.",
+   "ar": "اخترت التخصص ده عشان أنا مهتم بيه",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "zh-b2-day04-s09",
+   "zh": "正因为有你帮忙，事情才这么顺利。",
+   "pinyin": "Zhèng yīnwèi yǒu nǐ bāngmáng, shìqíng cái zhème shùnlì.",
+   "ar": "بفضل مساعدتك، الأمور ماشت كده بسلاسة",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "zh-b2-day04-s10",
+   "zh": "哪怕只有一线希望，我们也不能放弃。",
+   "pinyin": "Nǎpà zhǐyǒu yí xiànxīwàng, wǒmen yě bùnéng fàngqì.",
+   "ar": "حتى لو في أمل بسيط، ما ينفعش نستسلم",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "zh-b2-day04-s11",
+   "zh": "虽然他年纪不大，经验却很丰富。",
+   "pinyin": "Suīrán tā niánjì bú dà, jīngyàn què hěn fēngfù.",
+   "ar": "رغم إن سنه صغير، خبرته كبيرة",
+   "bytes": 28608
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "zh-b2-day04-s12",
+   "zh": "无论遇到什么困难，我们都要坚持下去。",
+   "pinyin": "Wúlùn yùdào shénme kùnnán, wǒmen dōu yào jiānchí xiàqù.",
+   "ar": "مهما قابلنا صعوبات، لازم نكمل للآخر",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "zh-b2-day04-s13",
+   "zh": "鉴于目前的情况，公司决定暂缓扩张。",
+   "pinyin": "Jiànyú mùqián de qíngkuàng, gōngsī juédìng zànhuǎn kuòzhāng.",
+   "ar": "في ضوء الظروف الحالية، الشركة قررت توقف التوسع مؤقتاً",
+   "bytes": 30912
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "zh-b2-day04-s14",
+   "zh": "尽管如此，他还是对未来充满信心。",
+   "pinyin": "Jǐnguǎn rúcǐ, tā háishì duì wèilái chōngmǎn xìnxīn.",
+   "ar": "ورغم كده، هو لسه متفائل بالمستقبل",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "zh-b2-day04-s15",
+   "zh": "与其在家待着，不如出去走走。",
+   "pinyin": "Yǔqí zàijiā dài zhe, bù rú chūqù zǒuzǒu.",
+   "ar": "بدل ما نقعد في البيت، أحسن نطلع نتمشى شوية",
+   "bytes": 24768
+  }
+ ]
+}
