@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "zh-b2-day19-s01",
+   "zh": "这家报社有一百多年的历史。",
+   "pinyin": "Zhèjiā bàoshè yǒu yì bǎiduōnián de lìshǐ.",
+   "ar": "الجورنال ده عنده تاريخ أكتر من مية سنة",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "zh-b2-day19-s02",
+   "zh": "记者在新闻现场发回了最新报道。",
+   "pinyin": "Jìzhě zài xīnwén xiànchǎng fāhuí le zuì xīn bàodào.",
+   "ar": "الصحفي بعت آخر تقرير من مكان الحدث",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "zh-b2-day19-s03",
+   "zh": "这条新闻的真实性还有待核实。",
+   "pinyin": "Zhè tiáo xīnwén de zhēnshíxìng háiyǒu dài héshí.",
+   "ar": "صحة الخبر ده لسه محتاجة تتأكد",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "zh-b2-day19-s04",
+   "zh": "自媒体改变了传统新闻的传播方式。",
+   "pinyin": "Zì méitǐ gǎibiàn le chuántǒng xīnwén de chuánbō fāngshì.",
+   "ar": "الإعلام الذاتي غيّر طريقة انتشار الأخبار التقليدية",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "zh-b2-day19-s05",
+   "zh": "新闻报道应该客观公正。",
+   "pinyin": "Xīnwén bàodào yīnggāi kèguān gōngzhèng.",
+   "ar": "التقارير الإخبارية لازم تكون محايدة وعادلة",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "zh-b2-day19-s06",
+   "zh": "这位主持人以犀利的提问而闻名。",
+   "pinyin": "Zhèwèi zhǔchírén yǐ xīlì de tíwèn ér wénmíng.",
+   "ar": "المذيع ده مشهور بأسئلته الحادة",
+   "bytes": 26688
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "zh-b2-day19-s07",
+   "zh": "网络媒体的发展速度超过了传统媒体。",
+   "pinyin": "Wǎngluò méitǐ de fāzhǎn sùdù chāoguò le chuántǒng méitǐ.",
+   "ar": "تطور الإعلام الإلكتروني أسرع من الإعلام التقليدي",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "zh-b2-day19-s08",
+   "zh": "假新闻的传播会造成严重的社会影响。",
+   "pinyin": "Jiǎxīnwén de chuánbō huì zàochéng yánzhòng de shèhuì yǐngxiǎng.",
+   "ar": "انتشار الأخبار الكدب بيعمل تأثير اجتماعي خطير",
+   "bytes": 31488
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "zh-b2-day19-s09",
+   "zh": "这家电视台的收视率一直很高。",
+   "pinyin": "Zhèjiā diànshìtái de shōushìlǜ yìzhí hěn gāo.",
+   "ar": "نسبة المشاهدة لقناة التلفزيون دي عالية على طول",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "zh-b2-day19-s10",
+   "zh": "记者冒着危险报道了战区的真实情况。",
+   "pinyin": "Jìzhě màozhe wēixiǎn bàodào le zhànqū de zhēnshí qíngkuàng.",
+   "ar": "الصحفي خاطر بنفسه علشان ينقل الحقيقة من منطقة الحرب",
+   "bytes": 31488
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "zh-b2-day19-s11",
+   "zh": "新闻发布会将在明天上午举行。",
+   "pinyin": "Xīnwén fābùhuì jiāng zài míngtiān shàngwǔ jǔxíng.",
+   "ar": "المؤتمر الصحفي هيتعمل بكرة الصبح",
+   "bytes": 27648
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "zh-b2-day19-s12",
+   "zh": "这篇报道揭露了企业的违法行为。",
+   "pinyin": "Zhèpiān bàodào jiēlù le qǐyè de wéifǎ xíngwéi.",
+   "ar": "التقرير ده كشف مخالفات الشركة القانونية",
+   "bytes": 27072
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "zh-b2-day19-s13",
+   "zh": "读者越来越倾向于在手机上阅读新闻。",
+   "pinyin": "Dúzhě yuèláiyuè qīngxiàng yú zài shǒujī shàng yuèdú xīnwén.",
+   "ar": "القراء بيميلوا أكتر لقراية الأخبار على الموبايل",
+   "bytes": 28992
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "zh-b2-day19-s14",
+   "zh": "媒体应该承担起社会责任。",
+   "pinyin": "Méitǐ yīnggāi chéngdān qǐ shèhuì zérèn.",
+   "ar": "الإعلام لازم يتحمل مسؤوليته الاجتماعية",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "zh-b2-day19-s15",
+   "zh": "这张照片获得了年度最佳新闻图片奖。",
+   "pinyin": "Zhèzhāng zhàopiān huòdé le niándù zuì jiā xīnwén túpiàn jiǎng.",
+   "ar": "الصورة دي خدت جايزة أحسن صورة صحفية للسنة",
+   "bytes": 30144
+  }
+ ]
+}

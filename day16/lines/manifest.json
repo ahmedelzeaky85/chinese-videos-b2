@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 16,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "zh-b2-day16-s01",
+   "zh": "这种新药已经通过了临床试验。",
+   "pinyin": "Zhèzhǒng xīnyào yǐjīng tōngguò le línchuáng shìyàn.",
+   "ar": "الدوا الجديد ده عدى التجارب السريرية",
+   "bytes": 26112
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "zh-b2-day16-s02",
+   "zh": "定期体检有助于早期发现疾病。",
+   "pinyin": "Dìngqī tǐjiǎn yǒu zhùyú zǎoqī fāxiàn jíbìng.",
+   "ar": "الكشف الدوري بيساعد في اكتشاف الأمراض بدري",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "zh-b2-day16-s03",
+   "zh": "医生建议他少吃油腻的食物。",
+   "pinyin": "Yīshēng jiànyì tā shǎo chī yóunì de shíwù.",
+   "ar": "الدكتور نصحه يقلل الأكل الدسم",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "zh-b2-day16-s04",
+   "zh": "手术进行得很顺利，病人恢复得很快。",
+   "pinyin": "Shǒushù jìnxíng de hěn shùnlì, bìngrén huīfù de hěn kuài.",
+   "ar": "العملية نجحت والمريض بيتحسن بسرعة",
+   "bytes": 31104
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "zh-b2-day16-s05",
+   "zh": "心理健康和身体健康同样重要。",
+   "pinyin": "Xīnlǐ jiànkāng hé shēntǐ jiànkāng tóngyàng zhòngyào.",
+   "ar": "الصحة النفسية زي الصحة الجسدية بالظبط",
+   "bytes": 28032
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "zh-b2-day16-s06",
+   "zh": "这种疾病的症状包括发烧和头痛。",
+   "pinyin": "Zhèzhǒng jíbìng de zhèngzhuàng bāokuò fāshāo hé tóutòng.",
+   "ar": "أعراض المرض ده بتشمل السخونة والصداع",
+   "bytes": 29184
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "zh-b2-day16-s07",
+   "zh": "现代医疗技术延长了许多患者的生命。",
+   "pinyin": "Xiàndài yīliáo jìshù yáncháng le xǔduō huànzhě de shēngmìng.",
+   "ar": "التقنيات الطبية الحديثة طوّلت عمر مرضى كتير",
+   "bytes": 30528
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "zh-b2-day16-s08",
+   "zh": "他每天坚持跑步，身体越来越好。",
+   "pinyin": "Tā měitiān jiānchí pǎobù, shēntǐ yuèláiyuè hǎo.",
+   "ar": "هو بيجري كل يوم وجسمه بيتحسن",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "zh-b2-day16-s09",
+   "zh": "长期熬夜会损害免疫系统。",
+   "pinyin": "Chángqī áoyè huì sǔnhài miǎnyì xìtǒng.",
+   "ar": "السهر الطويل بيضر جهاز المناعة",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "zh-b2-day16-s10",
+   "zh": "这家医院的设备非常先进。",
+   "pinyin": "Zhèjiā yīyuàn de shèbèi fēicháng xiān jìn.",
+   "ar": "أجهزة المستشفى دي متطورة جداً",
+   "bytes": 23232
+  },
+  {
+   "line": 11,
+   "file": "day16-line011.mp3",
+   "sentence_id": "zh-b2-day16-s11",
+   "zh": "疫苗接种是预防传染病的有效手段。",
+   "pinyin": "Yìmiáo jiēzhǒng shì yùfáng chuánrǎnbìng de yǒu xiào shǒuduàn.",
+   "ar": "التطعيم وسيلة فعالة للوقاية من الأمراض المعدية",
+   "bytes": 37824
+  },
+  {
+   "line": 12,
+   "file": "day16-line012.mp3",
+   "sentence_id": "zh-b2-day16-s12",
+   "zh": "她因为过度疲劳而住进了医院。",
+   "pinyin": "Tā yīnwèi guòdù píláo ér zhù jìn le yīyuàn.",
+   "ar": "اتحجزت في المستشفى بسبب التعب الزيادة",
+   "bytes": 28032
+  },
+  {
+   "line": 13,
+   "file": "day16-line013.mp3",
+   "sentence_id": "zh-b2-day16-s13",
+   "zh": "均衡的饮食对健康非常重要。",
+   "pinyin": "Jūnhéng de yǐnshí duì jiànkāng fēicháng zhòngyào.",
+   "ar": "الأكل المتوازن مهم جداً للصحة",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day16-line014.mp3",
+   "sentence_id": "zh-b2-day16-s14",
+   "zh": "这项研究为癌症治疗带来了新的希望。",
+   "pinyin": "Zhèxiàng yánjiū wèi áizhèng zhìliáo dàilái le xīn de xīwàng.",
+   "ar": "البحث ده جاب أمل جديد لعلاج السرطان",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day16-line015.mp3",
+   "sentence_id": "zh-b2-day16-s15",
+   "zh": "戒烟限酒是保持健康的必要条件。",
+   "pinyin": "Jièyān xiànjiǔ shì bǎochí jiànkāng de bìyào tiáojiàn.",
+   "ar": "بطلان التدخين وتقليل الشرب شرط أساسي للحفاظ على الصحة",
+   "bytes": 33024
+  }
+ ]
+}

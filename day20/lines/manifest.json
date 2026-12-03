@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 20,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "zh-b2-day20-s01",
+   "zh": "真正的友谊经得起时间的考验。",
+   "pinyin": "Zhēnzhèng de yǒuyì jīngdeqǐ shíjiān de kǎoyàn.",
+   "ar": "الصداقة الحقيقية بتستحمل اختبار الزمن",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "zh-b2-day20-s02",
+   "zh": "他们之间产生了误会。",
+   "pinyin": "Tāmen zhījiān chǎnshēng le wùhuì.",
+   "ar": "حصل سوء تفاهم بينهم",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "zh-b2-day20-s03",
+   "zh": "家人是我们最坚强的后盾。",
+   "pinyin": "Jiārén shì wǒmen zuì jiānqiáng de hòudùn.",
+   "ar": "العيلة هي أقوى سند لينا",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "zh-b2-day20-s04",
+   "zh": "沟通是解决矛盾的最好办法。",
+   "pinyin": "Gōutōng shì jiějué máodùn de zuìhǎo bànfǎ.",
+   "ar": "التواصل هو أحسن طريقة لحل الخلافات",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "zh-b2-day20-s05",
+   "zh": "他非常珍惜和老朋友之间的感情。",
+   "pinyin": "Tā fēicháng zhēnxī hé lǎopéngyǒu zhījiān de gǎnqíng.",
+   "ar": "هو بيقدّر جداً علاقته بأصحابه القدامى",
+   "bytes": 29568
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "zh-b2-day20-s06",
+   "zh": "信任是任何关系的基础。",
+   "pinyin": "Xìnrèn shì rènhé guānxì de jīchǔ.",
+   "ar": "الثقة هي أساس أي علاقة",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "zh-b2-day20-s07",
+   "zh": "他们经过多年的相处，感情越来越深。",
+   "pinyin": "Tāmen jīngguò duōnián de xiāngchǔ, gǎnqíng yuèláiyuè shēn.",
+   "ar": "بعد سنين من التعامل، علاقتهم بقت أعمق",
+   "bytes": 29952
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "zh-b2-day20-s08",
+   "zh": "有时候沉默比说话更有力量。",
+   "pinyin": "Yǒushíhòu chénmò bǐ shuōhuà gèng yǒu lìliàng.",
+   "ar": "أحياناً السكوت أقوى من الكلام",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "zh-b2-day20-s09",
+   "zh": "她向朋友倾诉了自己的烦恼。",
+   "pinyin": "Tā xiàng péngyǒu qīngsù le zìjǐ de fánnǎo.",
+   "ar": "هي حكت لصاحبتها عن مشاكلها",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "zh-b2-day20-s10",
+   "zh": "宽容和理解能让关系更加和谐。",
+   "pinyin": "Kuānróng hé lǐjiě néng ràng guānxì gèng jiā hé xié.",
+   "ar": "التسامح والتفاهم بيخلوا العلاقة أحسن",
+   "bytes": 28224
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "zh-b2-day20-s11",
+   "zh": "他为自己的错误向同事道歉了。",
+   "pinyin": "Tā wèi zìjǐ de cuòwù xiàng tóngshì dàoqiàn le.",
+   "ar": "هو اعتذر لزميله عن غلطته",
+   "bytes": 25152
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "zh-b2-day20-s12",
+   "zh": "异地恋需要双方更多的付出。",
+   "pinyin": "Yìdì liàn xūyào shuāngfāng gèng duō de fùchū.",
+   "ar": "العلاقة عن بعد محتاجة مجهود أكتر من الطرفين",
+   "bytes": 27264
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "zh-b2-day20-s13",
+   "zh": "我们应该学会控制自己的情绪。",
+   "pinyin": "Wǒmen yīnggāi xuéhuì kòngzhì zìjǐ de qíngxù.",
+   "ar": "لازم نتعلم نتحكم في مشاعرنا",
+   "bytes": 27072
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "zh-b2-day20-s14",
+   "zh": "真诚待人是赢得尊重的前提。",
+   "pinyin": "Zhēnchéng dàirén shì yíngdé zūnzhòng de qiántí.",
+   "ar": "الصدق مع الناس هو أساس كسب الاحترام",
+   "bytes": 26688
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "zh-b2-day20-s15",
+   "zh": "父母的支持给了我前进的勇气。",
+   "pinyin": "Fùmǔ de zhīchí gěi le wǒ qiánjìn de yǒngqì.",
+   "ar": "دعم والديّ اداني الشجاعة أكمل",
+   "bytes": 23424
+  }
+ ]
+}

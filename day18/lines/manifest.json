@@ -1,0 +1,188 @@
+{
+ "level": "b2",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "zh-b2-day18-s01",
+   "zh": "欧麦尔，这次展览你去看了吗？",
+   "pinyin": "Ōumàiěr, zhècì zhǎnlǎn nǐ qù kàn le ma?",
+   "ar": "عمر، رحت المعرض ده؟",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "zh-b2-day18-s02",
+   "zh": "去了，展出了两百多幅作品，非常精彩。",
+   "pinyin": "Qù le, zhǎnchū le liǎngbǎiduō fú zuòpǐn, fēicháng jīngcǎi.",
+   "ar": "روحت، فيه أكتر من ميتين لوحة معروضة، روعة",
+   "bytes": 36672
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "zh-b2-day18-s03",
+   "zh": "听说这位画家的作品充满了想象力。",
+   "pinyin": "Tīngshuō zhèwèi huàjiā de zuòpǐn chōngmǎn le xiǎngxiànglì.",
+   "ar": "سمعت إن لوحات الفنان ده مليانة خيال",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "zh-b2-day18-s04",
+   "zh": "确实，他的风格融合了传统和现代。",
+   "pinyin": "Quèshí, tā de fēnggé rónghé le chuántǒng hé xiàndài.",
+   "ar": "فعلاً، أسلوبه بيجمع بين التقليدي والحديث",
+   "bytes": 31104
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "zh-b2-day18-s05",
+   "zh": "保护环境也是我们每个人的责任。",
+   "pinyin": "Bǎohù huánjìng yě shì wǒmen měi ge rén de zérèn.",
+   "ar": "حماية البيئة برضه مسؤولية كل واحد فينا",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "zh-b2-day18-s06",
+   "zh": "没错，气候变化已经影响了农业生产。",
+   "pinyin": "Méicuò, qìhòu biànhuà yǐjīng yǐngxiǎng le nóngyè shēngchǎn.",
+   "ar": "مظبوط، تغير المناخ أثر على الإنتاج الزراعي خلاص",
+   "bytes": 33792
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "zh-b2-day18-s07",
+   "zh": "很多国家承诺减少碳排放。",
+   "pinyin": "Hěn duō guójiā chéngnuò jiǎnshǎo tàn páifàng.",
+   "ar": "دول كتير وعدت تقلل انبعاثات الكربون",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "zh-b2-day18-s08",
+   "zh": "可再生能源正在逐步取代化石燃料。",
+   "pinyin": "Kě zài shēngnéngyuán zhèngzài zhúbù qǔdài huàshí ránliào.",
+   "ar": "الطاقة المتجددة بتاخد مكان الوقود الأحفوري بالتدريج",
+   "bytes": 33024
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "zh-b2-day18-s09",
+   "zh": "你关注最近的选举新闻了吗？",
+   "pinyin": "Nǐ guānzhù zuìjìn de xuǎnjǔ xīnwén le ma?",
+   "ar": "إنت بتتابع أخبار الانتخابات الأخيرة؟",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "zh-b2-day18-s10",
+   "zh": "关注了，两位候选人就经济政策辩论得很激烈。",
+   "pinyin": "Guānzhù le, liǎngwèi hòuxuǎnrén jiù jīngjì zhèngcè biànlùn de hěn jīliè.",
+   "ar": "بتابعها، المرشحين بيتناقشوا في السياسة الاقتصادية بسخونة",
+   "bytes": 36288
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "zh-b2-day18-s11",
+   "zh": "选民们最关心的是就业问题。",
+   "pinyin": "Xuǎnmínmen zuì guānxīn de shì jiù yè wèntí.",
+   "ar": "الناخبين أكتر حاجة بيهتموا بيها هي الشغل",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "zh-b2-day18-s12",
+   "zh": "新政府上台后推行了不少改革。",
+   "pinyin": "Xīnzhèngfǔ shàngtái hòu tuīxíng le bù shǎo gǎigé.",
+   "ar": "الحكومة الجديدة عملت إصلاحات كتير بعد ما وصلت",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "zh-b2-day18-s13",
+   "zh": "这次选举的投票率创了历史新高。",
+   "pinyin": "Zhècì xuǎnjǔ de tóupiàolǜ chuàng le lìshǐ xīngāo.",
+   "ar": "نسبة التصويت في الانتخابات دي عملت رقم قياسي",
+   "bytes": 27072
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "zh-b2-day18-s14",
+   "zh": "这说明大家越来越关心国家的未来。",
+   "pinyin": "Zhè shuōmíng dàjiā yuèláiyuè guānxīn guójiā de wèilái.",
+   "ar": "ده بيوري إن الناس بقت تهتم بمستقبل البلد أكتر",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "zh-b2-day18-s15",
+   "zh": "音乐没有国界，你同意吗？",
+   "pinyin": "Yīnyuè méiyǒu guójiè, nǐ tóngyì ma?",
+   "ar": "الموسيقى ملهاش حدود، موافق؟",
+   "bytes": 21312
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "zh-b2-day18-s16",
+   "zh": "完全同意，好的音乐能打动所有人的心。",
+   "pinyin": "Wánquán tóngyì, hǎo de yīnyuè néng dǎdòng suǒyǒurén de xīn.",
+   "ar": "موافقة تماماً، الموسيقى الكويسة بتلمس قلوب كل الناس",
+   "bytes": 30144
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "zh-b2-day18-s17",
+   "zh": "文化交流能增进不同国家之间的了解。",
+   "pinyin": "Wénhuà jiāoliú néng zēngjìn bù tóng guójiā zhījiān de liǎojiě.",
+   "ar": "التبادل الثقافي بيزود التفاهم بين الدول",
+   "bytes": 32832
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "zh-b2-day18-s18",
+   "zh": "所以我们应该多举办这样的活动。",
+   "pinyin": "Suǒyǐ wǒmen yīnggāi duō jǔbàn zhèyàng de huódòng.",
+   "ar": "علشان كده لازم نعمل أنشطة زي دي أكتر",
+   "bytes": 23232
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "zh-b2-day18-s19",
+   "zh": "下周还有一场音乐会，一起去吧？",
+   "pinyin": "Xiàzhōu háiyǒu yì chǎng yīnyuèhuì, yìqǐ qù ba?",
+   "ar": "الأسبوع الجاي في حفلة موسيقية، نروح مع بعض؟",
+   "bytes": 23808
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "zh-b2-day18-s20",
+   "zh": "好啊，我很期待。",
+   "pinyin": "Hǎo a, wǒ hěn qīdài.",
+   "ar": "أيوه، أنا مستنية",
+   "bytes": 12672
+  }
+ ]
+}

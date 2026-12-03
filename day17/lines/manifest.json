@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "zh-b2-day17-s01",
+   "zh": "这次展览展出了两百多幅油画作品。",
+   "pinyin": "Zhècì zhǎnlǎn zhǎnchū le liǎngbǎiduō fú yóuhuà zuòpǐn.",
+   "ar": "المعرض ده بيعرض أكتر من ميتين لوحة زيتية",
+   "bytes": 28224
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "zh-b2-day17-s02",
+   "zh": "传统艺术需要年轻一代的传承。",
+   "pinyin": "Chuántǒng yìshù xūyào niánqīng yídài de chuánchéng.",
+   "ar": "الفن التقليدي محتاج جيل الشباب يحافظ عليه",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "zh-b2-day17-s03",
+   "zh": "这部电影获得了国际电影节的最佳影片奖。",
+   "pinyin": "Zhèbù diànyǐng huòdé le guójì diànyǐngjié de zuì jiā yǐngpiànjiǎng.",
+   "ar": "الفيلم ده خد جايزة أحسن فيلم في مهرجان سينمائي عالمي",
+   "bytes": 36288
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "zh-b2-day17-s04",
+   "zh": "音乐没有国界，能打动所有人的心。",
+   "pinyin": "Yīnyuè méiyǒu guójiè, néng dǎdòng suǒyǒurén de xīn.",
+   "ar": "الموسيقى ملهاش حدود وبتلمس قلوب كل الناس",
+   "bytes": 28224
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "zh-b2-day17-s05",
+   "zh": "他的小说反映了当代社会的现实。",
+   "pinyin": "Tā de xiǎoshuō fǎnyìng le dāngdài shèhuì de xiànshí.",
+   "ar": "روايته بتعكس واقع المجتمع المعاصر",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "zh-b2-day17-s06",
+   "zh": "这个博物馆收藏了许多珍贵的文物。",
+   "pinyin": "Zhège bówùguǎn shōucáng le xǔduō zhēnguì de wénwù.",
+   "ar": "المتحف ده عنده مقتنيات أثرية قيمة كتير",
+   "bytes": 28608
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "zh-b2-day17-s07",
+   "zh": "京剧是中国的传统艺术形式之一。",
+   "pinyin": "Jīngjù shì Zhōngguó de chuántǒng yìshù xíngshì zhīyī.",
+   "ar": "أوبرا بكين من الفنون التقليدية الصينية",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "zh-b2-day17-s08",
+   "zh": "这位画家的作品充满了想象力。",
+   "pinyin": "Zhèwèi huàjiā de zuòpǐn chōngmǎn le xiǎngxiànglì.",
+   "ar": "لوحات الفنان ده مليانة خيال",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "zh-b2-day17-s09",
+   "zh": "文化交流增进了两国人民之间的了解。",
+   "pinyin": "Wénhuà jiāoliú zēngjìn le liǎngguó rénmín zhījiān de liǎojiě.",
+   "ar": "التبادل الثقافي زوّد التفاهم بين شعبي البلدين",
+   "bytes": 32832
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "zh-b2-day17-s10",
+   "zh": "她从小就学习芭蕾舞。",
+   "pinyin": "Tā cóngxiǎo jiù xuéxí bālěiwǔ.",
+   "ar": "هي بتتعلم باليه من وهي صغيرة",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "zh-b2-day17-s11",
+   "zh": "这部电视剧讲述了一个感人的故事。",
+   "pinyin": "Zhèbù diànshìjù jiǎngshù le yì ge gǎnrén de gùshì.",
+   "ar": "المسلسل ده بيحكي قصة مؤثرة",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "zh-b2-day17-s12",
+   "zh": "艺术来源于生活，又高于生活。",
+   "pinyin": "Yìshù lái yuányú shēnghuó, yòu gāoyú shēnghuó.",
+   "ar": "الفن بييجي من الحياة بس أعلى منها",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "zh-b2-day17-s13",
+   "zh": "这场音乐会的门票很快就卖光了。",
+   "pinyin": "Zhèchǎng yīnyuèhuì de ménpiào hěn kuài jiù màiguāng le.",
+   "ar": "تذاكر الحفلة دي خلصت بسرعة",
+   "bytes": 26688
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "zh-b2-day17-s14",
+   "zh": "书法是中国特有的传统艺术。",
+   "pinyin": "Shūfǎ shì Zhōngguó tèyǒu de chuántǒng yìshù.",
+   "ar": "الخط فن تقليدي خاص بالصين",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "zh-b2-day17-s15",
+   "zh": "年轻人应该更多地了解传统文化。",
+   "pinyin": "Niánqīngrén yīnggāi gèng duōdì liǎojiě chuántǒng wénhuà.",
+   "ar": "الشباب لازم يعرفوا أكتر عن الثقافة التقليدية",
+   "bytes": 26112
+  }
+ ]
+}
