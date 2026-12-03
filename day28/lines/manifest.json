@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "zh-b2-day28-s01",
+   "zh": "无人驾驶汽车已经开始在一些城市测试。",
+   "pinyin": "Wúrén jiàshǐ qìchē yǐjīng kāishǐ zài yìxiē chéngshì cèshì.",
+   "ar": "العربيات من غير سواق بدأت تتجرب في مدن كتير",
+   "bytes": 33792
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "zh-b2-day28-s02",
+   "zh": "虚拟现实技术将改变我们的娱乐方式。",
+   "pinyin": "Xūnǐ xiànshí jìshù jiāng gǎibiàn wǒmen de yúlè fāngshì.",
+   "ar": "تقنية الواقع الافتراضي هتغير طريقة تسليتنا",
+   "bytes": 30528
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "zh-b2-day28-s03",
+   "zh": "人工智能可以帮医生更快地诊断疾病。",
+   "pinyin": "Réngōng zhìnéng kěyǐ bāng yīshēng gèng kuài dì zhěnduàn jíbìng.",
+   "ar": "الذكاء الاصطناعي يقدر يساعد الدكاترة يشخصوا الأمراض أسرع",
+   "bytes": 31104
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "zh-b2-day28-s04",
+   "zh": "未来的手机可能会变得更薄更智能。",
+   "pinyin": "Wèilái de shǒujī kěnéng huì biànde gèng báo gèng zhìnéng.",
+   "ar": "موبايلات المستقبل ممكن تبقى أرفع وأذكى",
+   "bytes": 31488
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "zh-b2-day28-s05",
+   "zh": "太空旅行在将来可能会变得像坐飞机一样普通。",
+   "pinyin": "Tài kōng lǚxíng zài jiānglái kěnéng huì biànde xiàng zuò fēijī yíyàng pǔtōng.",
+   "ar": "السفر للفضاء في المستقبل ممكن يبقى عادي زي الطيارة",
+   "bytes": 33792
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "zh-b2-day28-s06",
+   "zh": "智能家居让我们的生活更加方便。",
+   "pinyin": "Zhìnéng jiājū ràng wǒmen de shēnghuó gèng jiā fāngbiàn.",
+   "ar": "البيت الذكي بيخلي حياتنا أسهل",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "zh-b2-day28-s07",
+   "zh": "机器人将在更多的领域代替人类工作。",
+   "pinyin": "Jīqìrén jiāng zài gèng duō de lǐngyù dàitì rénlèi gōngzuò.",
+   "ar": "الروبوتات هتشتغل مكان البشر في مجالات أكتر",
+   "bytes": 33984
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "zh-b2-day28-s08",
+   "zh": "脑机接口技术可能会帮助瘫痪病人重新行动。",
+   "pinyin": "Nǎojī jiēkǒu jìshù kěnéng huì bāngzhù tānhuàn bìngrén chóngxīn xíngdòng.",
+   "ar": "تقنية توصيل المخ بالكمبيوتر ممكن تساعد مرضى الشلل يتحركوا تاني",
+   "bytes": 36864
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "zh-b2-day28-s09",
+   "zh": "未来的城市将更加环保和智能。",
+   "pinyin": "Wèilái de chéngshì jiāng gèng jiā huánbǎo hé zhìnéng.",
+   "ar": "مدن المستقبل هتبقى أكتر حماية للبيئة وأذكى",
+   "bytes": 31104
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "zh-b2-day28-s10",
+   "zh": "五Ｇ网络让远程手术成为可能。",
+   "pinyin": "Wǔ Ｇ wǎngluò ràng yuǎnchéng shǒushù chéngwéi kěnéng.",
+   "ar": "شبكة الفايف جي خلت العمليات عن بعد ممكنة",
+   "bytes": 28224
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "zh-b2-day28-s11",
+   "zh": "量子技术将在安全通信领域发挥重要作用。",
+   "pinyin": "Liàngzǐ jìshù jiāng zài ānquán tōngxìn lǐngyù fāhuī zhòngyào zuòyòng.",
+   "ar": "تقنية الكم هتلعب دور مهم في الاتصالات الآمنة",
+   "bytes": 36672
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "zh-b2-day28-s12",
+   "zh": "科学家们正在研究延缓衰老的方法。",
+   "pinyin": "Kēxuéjiāmen zhèngzài yánjiū yánhuǎn shuāilǎo de fāngfǎ.",
+   "ar": "العلماء بيدرسوا طرق تأخير الشيخوخة",
+   "bytes": 29568
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "zh-b2-day28-s13",
+   "zh": "未来的教室可能没有黑板和粉笔。",
+   "pinyin": "Wèilái de jiàoshì kěnéng méiyǒu hēibǎn hé fěnbǐ.",
+   "ar": "فصول المستقبل ممكن تبقى من غير سبورة وطباشير",
+   "bytes": 29568
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "zh-b2-day28-s14",
+   "zh": "无人机配送已经开始在一些地区试行。",
+   "pinyin": "Wúrénjī pèisòng yǐjīng kāishǐ zài yìxiē dìqū shìxíng.",
+   "ar": "التوصيل بالدرون بدأ يتجرب في مناطق معينة",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "zh-b2-day28-s15",
+   "zh": "科技的发展既带来了机遇，也带来了挑战。",
+   "pinyin": "Kējì de fāzhǎn jì dàilái le jīyù, yě dàilái le tiǎozhàn.",
+   "ar": "تطور التكنولوجيا جاب فرص وجاب تحديات كمان",
+   "bytes": 30144
+  }
+ ]
+}

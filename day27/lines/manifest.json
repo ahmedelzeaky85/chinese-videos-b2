@@ -1,0 +1,143 @@
+{
+ "level": "b2",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "zh-b2-day27-s01",
+   "zh": "这场比赛吸引了上百万观众观看。",
+   "pinyin": "Zhèchǎng bǐ sài xīyǐn le shàngbǎiwàn guānzhòng guānkàn.",
+   "ar": "الماتش ده جذب أكتر من مليون مشاهد",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "zh-b2-day27-s02",
+   "zh": "他从小就开始练习游泳。",
+   "pinyin": "Tā cóngxiǎo jiù kāishǐ liànxí yóuyǒng.",
+   "ar": "هو بيتمرن على السباحة من وهو صغير",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "zh-b2-day27-s03",
+   "zh": "运动员们为这次奥运会准备了四年。",
+   "pinyin": "Yùndòngyuánmen wèi zhècì àoyùnhuì zhǔnbèi le sìnián.",
+   "ar": "الرياضيين جهزوا للأولمبياد دي أربع سنين",
+   "bytes": 27264
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "zh-b2-day27-s04",
+   "zh": "她在决赛中打破了自己保持的纪录。",
+   "pinyin": "Tā zài juésài zhōng dǎpò le zìjǐ bǎochí de jìlù.",
+   "ar": "هي كسرت الرقم القياسي بتاعها في النهائي",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "zh-b2-day27-s05",
+   "zh": "团队精神是取得胜利的关键。",
+   "pinyin": "Tuánduì jīngshén shì qǔdé shènglì de guānjiàn.",
+   "ar": "روح الفريق هي مفتاح الفوز",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "zh-b2-day27-s06",
+   "zh": "教练对队员们的表现非常满意。",
+   "pinyin": "Jiàoliàn duì duìyuánmen de biǎoxiàn fēicháng mǎnyì.",
+   "ar": "الكابتن مبسوط جداً من أداء اللعيبة",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "zh-b2-day27-s07",
+   "zh": "这场比赛的胜负将在最后一刻决定。",
+   "pinyin": "Zhèchǎng bǐ sài de shèngfù jiāng zài zuìhòu yí kè juédìng.",
+   "ar": "نتيجة الماتش ده هتتحسم في اللحظة الأخيرة",
+   "bytes": 25344
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "zh-b2-day27-s08",
+   "zh": "失败并不可怕，可怕的是失去信心。",
+   "pinyin": "Shībài bìng bù kěpà, kěpà de shì shīqù xìnxīn.",
+   "ar": "الخسارة مش مخيفة، المخيف إنك تفقد الثقة",
+   "bytes": 33024
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "zh-b2-day27-s09",
+   "zh": "他每天训练六个小时，从不间断。",
+   "pinyin": "Tā měitiān xùnliàn liù ge xiǎoshí, cóngbù jiànduàn.",
+   "ar": "هو بيتمرن ست ساعات كل يوم من غير انقطاع",
+   "bytes": 28032
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "zh-b2-day27-s10",
+   "zh": "体育比赛不仅锻炼身体，还培养意志。",
+   "pinyin": "Tǐyù bǐsài bù jǐn duànliàn shēntǐ, hái péiyǎng yìzhì.",
+   "ar": "الرياضة مش بس بتقوي الجسم، لأ كمان بتنمي الإرادة",
+   "bytes": 30144
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "zh-b2-day27-s11",
+   "zh": "这个球队的防守非常出色。",
+   "pinyin": "Zhège qiúduì de fángshǒu fēicháng chūsè.",
+   "ar": "دفاع الفريق ده ممتاز",
+   "bytes": 22848
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "zh-b2-day27-s12",
+   "zh": "观众们为选手们加油助威。",
+   "pinyin": "Guānzhòngmen wèi xuǎnshǒumen jiāyóu zhùwēi.",
+   "ar": "الجمهور بيشجع اللعيبة",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "zh-b2-day27-s13",
+   "zh": "他在马拉松比赛中获得了第三名。",
+   "pinyin": "Tā zài mǎlāsōng bǐ sài zhōng huòdé le dì sānmíng.",
+   "ar": "هو خد المركز التالت في سباق الماراثون",
+   "bytes": 26688
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "zh-b2-day27-s14",
+   "zh": "公平竞赛是体育精神的核心。",
+   "pinyin": "Gōngpíng jìngsài shì tǐyù jīngshén de héxīn.",
+   "ar": "اللعب النضيف هو جوهر الروح الرياضية",
+   "bytes": 25152
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "zh-b2-day27-s15",
+   "zh": "无论输赢，都要尊重对手。",
+   "pinyin": "Wúlùn shūyíng, dōu yào zūnzhòng duì shǒu.",
+   "ar": "كسبت أو خسرت، لازم تحترم الخصم",
+   "bytes": 23808
+  }
+ ]
+}
